@@ -114,14 +114,14 @@ If you'd prefer regular Cobblemon battles, real time battles can be turned off i
 for everyone in the raid. These work a little differently:
 
 - Every player fights the boss in the same battle and takes their own turn.
-- Your entire party can be used, and is healed before the battle starts.
-- You can only choose **Battle** or **Run**. Items can't be used, and players can't be revived.
+- You'll only use the one Pokémon you choose in the lobby. It's healed before the battle starts.
+- You can only choose **Battle** or **Run**. Items can't be used.
+- If your Pokémon is knocked out, it misses the next turn and returns for the one after.
 - The boss attacks a second player each round if there are 3 or more of you.
-- You're out once your entire party has fainted. The raid is lost if this happens to everyone.
 
-The boss also becomes stronger as your Pokémon faint. This counts the Pokémon of every player in the raid:
+The boss also becomes stronger each time a Pokémon is knocked out. This counts every player in the raid:
 
-| Pokémon fainted | What happens |
+| Knockouts | What happens |
 |---|---|
 | 3 | Raises the boss's Attack or Sp. Atk by 1 stage, whichever is higher |
 | 6 | Raises the boss's Defence or Sp. Def by 2 stages, whichever is higher |

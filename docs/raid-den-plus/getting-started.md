@@ -30,7 +30,8 @@ Right-click the crystal to open its lobby. This shows the boss's silhouette, lev
 stronger bosses.
 
 From here, you can choose to enter alone or with other players. In Tera and Max Raids, changing your Pokémon opens
-your PC, even if you're not near one. Double-click a Pokémon to select it. Rogue Mega Raids use your entire party instead.
+your PC, even if you're not near one. Double-click a Pokémon to select it. Rogue Mega Raids use your entire party instead, unless real time battles
+are turned off in the [settings](settings.md#config-file).
 
 The host can start the raid once every player is ready.
 
