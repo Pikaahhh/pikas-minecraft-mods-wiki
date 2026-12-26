@@ -1,0 +1,227 @@
+site_name: Pika's Minecraft Mods Wiki
+site_description: Your one stop destination for learning all there is to know about the mods I've made.
+site_url: !ENV [SITE_URL, '']
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  font:
+    text: Rubik
+    code: JetBrains Mono
+  favicon: assets/favicon.png
+  logo: assets/ogerpon-small.png
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.tabs.link
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+
+extra:
+  generator: false
+  page_icons:
+    getting-started.md: icons/writable_book.png
+    modes.md: icons/comparator.png
+    faq.md: icons/oak_sign.png
+    troubleshooting.md: icons/spyglass.png
+    hyperspace/distortions.md: icons/distortion_splicer.png
+    hyperspace/donuts.md: items/donut_plain.png
+    hyperspace/trips.md: icons/clock_00.png
+    hyperspace/quick-battles.md: icons/iron_sword.png
+    wormholes/item-analyser.md: items/fossil_analyzer.png
+    wormholes/ultra-warp-ride.md: icons/firework_rocket.png
+    wormholes/ultra-space.md: icons/ender_eye.png
+    bosses/index.md: icons/diamond_sword.png
+    bosses/hoopa-unbound.md: logo.png
+    bosses/necrozma.md: icons/end_crystal.png
+    datapacks/index.md: icons/command_block.png
+    datapacks/pokemon-tags.md: icons/name_tag.png
+    datapacks/wormhole-pools.md: icons/water_bucket.png
+    datapacks/floating-poke-ball-loot.md: icons/gold_ingot.png
+    datapacks/boss-fights.md: icons/netherite_sword.png
+    datapacks/ultra-beasts.md: icons/dragon_breath.png
+    datapacks/ultra-beast-worlds.md: icons/filled_map.png
+    items.md: icons/bundle.png
+    rewards.md: icons/emerald.png
+    advancements.md: icons/experience_bottle.png
+    controls.md: icons/lever.png
+    settings.md: icons/redstone.png
+    commands.md: icons/command_block_minecart.png
+    requirements.md: icons/iron_pickaxe.png
+    raid-den-plus/index.md: rdp-logo.png
+    raid-den-plus/getting-started.md: icons/writable_book.png
+    raid-den-plus/tera-raids.md: icons/den_tera.png
+    raid-den-plus/max-raids.md: icons/den_max.png
+    raid-den-plus/mega-raids.md: icons/den_mega.png
+    raid-den-plus/mega-bosses.md: icons/den_mega.png
+    raid-den-plus/mega-moves.md: icons/den_mega.png
+    raid-den-plus/move-animations.md: icons/den_max.png
+    raid-den-plus/star-levels.md: icons/nether_star.png
+    raid-den-plus/rewards.md: icons/emerald.png
+    raid-den-plus/maps.md: icons/map.png
+    raid-den-plus/controls.md: icons/lever.png
+    raid-den-plus/settings.md: icons/redstone.png
+    raid-den-plus/datapacks.md: icons/command_block.png
+    raid-den-plus/custom-tera-boss.md: icons/den_tera.png
+    raid-den-plus/custom-max-boss.md: icons/den_max.png
+    raid-den-plus/custom-mega-boss.md: icons/den_mega.png
+    raid-den-plus/custom-mega-moves.md: icons/den_mega.png
+    credits.md: icons/book.png
+    raid-den-plus/raid-rewards.md: icons/gold_ingot.png
+    raid-den-plus/requirements.md: icons/iron_pickaxe.png
+    raid-den-plus/faq.md: icons/oak_sign.png
+    raid-den-plus/troubleshooting.md: icons/spyglass.png
+  page_banners:
+    index.md: home 52%
+    credits.md: home 52%
+    hyperspace-wormholes.md: hero 60%
+    raid-den-plus/index.md: rdp-dens 62%
+    raid-den-plus/getting-started.md: rdp-max-den 80%
+    raid-den-plus/tera-raids.md: rdp-tera-battle 45%
+    raid-den-plus/max-raids.md: rdp-max-battle 30%
+    raid-den-plus/mega-raids.md: rdp-mega-den 55%
+    raid-den-plus/mega-bosses.md: rdp-mega-den 55%
+    raid-den-plus/mega-moves.md: rdp-mega-den 55%
+    raid-den-plus/move-animations.md: rdp-max-darkness-2 40%
+    raid-den-plus/star-levels.md: rdp-tera-catch-3 45%
+    raid-den-plus/rewards.md: rdp-tera-catch-2 45%
+    raid-den-plus/maps.md: rdp-dens 70%
+    raid-den-plus/controls.md: rdp-mega-den 55%
+    raid-den-plus/settings.md: rdp-max-darkness-2 40%
+    raid-den-plus/custom-tera-boss.md: rdp-tera-battle 45%
+    raid-den-plus/custom-max-boss.md: rdp-max-darkness-1 50%
+    raid-den-plus/custom-mega-boss.md: rdp-mega-den 55%
+    raid-den-plus/custom-mega-moves.md: rdp-mega-den 55%
+    raid-den-plus/datapacks.md: rdp-dens 62%
+    raid-den-plus/raid-rewards.md: rdp-tera-catch-1 45%
+    raid-den-plus/requirements.md: rdp-max-den 80%
+    raid-den-plus/faq.md: rdp-tera-lobby 50%
+    raid-den-plus/troubleshooting.md: rdp-dens 70%
+    getting-started.md: distortion 55%
+    modes.md: megalopolis 55%
+    faq.md: crag 55%
+    troubleshooting.md: cliff 60%
+    hyperspace/distortions.md: distortion 55%
+    hyperspace/donuts.md: hyperspace 60%
+    hyperspace/trips.md: ball 45%
+    hyperspace/quick-battles.md: quick-battle 55%
+    wormholes/item-analyser.md: machine 35%
+    wormholes/ultra-warp-ride.md: hero 60%
+    wormholes/ultra-space.md: wormholes 45%
+    bosses/index.md: megalopolis 60%
+    bosses/hoopa-unbound.md: hoopa 40%
+    bosses/necrozma.md: megalopolis 50%
+    datapacks/index.md: arena 45%
+    datapacks/pokemon-tags.md: jungle 38%
+    datapacks/wormhole-pools.md: cave 50%
+    datapacks/floating-poke-ball-loot.md: ball 60%
+    datapacks/boss-fights.md: boss 45%
+    datapacks/ultra-beasts.md: ruin 60%
+    datapacks/ultra-beast-worlds.md: arena 45%
+    items.md: deep_sea 50%
+    rewards.md: desert 55%
+    advancements.md: crater 55%
+    controls.md: quick-battle 55%
+    settings.md: water 60%
+    commands.md: forest 60%
+    requirements.md: plant 85%
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/recipes.js
+  - javascripts/ogerpon.js
+  - javascripts/builder.js
+  - javascripts/ogerpon-spots.js
+
+not_in_nav: |
+  /credits.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Hyperspace & Wormholes:
+      - About H&W: hyperspace-wormholes.md
+      - Getting Started: getting-started.md
+      - Modes: modes.md
+      - Hyperspace:
+          - Spatial Distortions: hyperspace/distortions.md
+          - Donuts: hyperspace/donuts.md
+          - Inside Hyperspace: hyperspace/trips.md
+          - Quick Battles: hyperspace/quick-battles.md
+      - Wormholes:
+          - Wormhole Machine: wormholes/item-analyser.md
+          - Ultra Warp Ride: wormholes/ultra-warp-ride.md
+          - Ultra Space: wormholes/ultra-space.md
+      - Bosses:
+          - How Boss Fights Work: bosses/index.md
+          - Hoopa Unbound: bosses/hoopa-unbound.md
+          - Necrozma: bosses/necrozma.md
+      - Datapacks:
+          - What You Can Change: datapacks/index.md
+          - Pokémon Tags: datapacks/pokemon-tags.md
+          - Wormhole Pokémon Pools: datapacks/wormhole-pools.md
+          - Floating Poké Ball Loot: datapacks/floating-poke-ball-loot.md
+          - Boss Fights: datapacks/boss-fights.md
+          - Ultra Beasts: datapacks/ultra-beasts.md
+          - Ultra Beast Worlds: datapacks/ultra-beast-worlds.md
+      - Reference:
+          - Items And Blocks: items.md
+          - Rewards: rewards.md
+          - Advancements: advancements.md
+          - Controls: controls.md
+          - Settings: settings.md
+          - Commands: commands.md
+          - Requirements: requirements.md
+      - FAQ & Troubleshooting:
+          - Common Questions: faq.md
+          - Fixing Problems: troubleshooting.md
+  - Raid Den Plus:
+      - About CRD+: raid-den-plus/index.md
+      - Getting Started: raid-den-plus/getting-started.md
+      - Raids:
+          - Tera Raids: raid-den-plus/tera-raids.md
+          - Max Raids: raid-den-plus/max-raids.md
+          - Rogue Mega Raids: raid-den-plus/mega-raids.md
+          - Rogue Mega Bosses: raid-den-plus/mega-bosses.md
+          - Rogue Mega Moves: raid-den-plus/mega-moves.md
+          - Star Levels: raid-den-plus/star-levels.md
+      - Datapacks:
+          - What You Can Change: raid-den-plus/datapacks.md
+          - Custom Tera Raid Boss: raid-den-plus/custom-tera-boss.md
+          - Custom Max Raid Boss: raid-den-plus/custom-max-boss.md
+          - Custom Mega Raid Boss: raid-den-plus/custom-mega-boss.md
+          - Custom Mega Moves: raid-den-plus/custom-mega-moves.md
+          - Raid Rewards: raid-den-plus/raid-rewards.md
+      - Reference:
+          - Raid Dens On Maps: raid-den-plus/maps.md
+          - Rewards: raid-den-plus/rewards.md
+          - Move Animations: raid-den-plus/move-animations.md
+          - Controls: raid-den-plus/controls.md
+          - Settings: raid-den-plus/settings.md
+          - Requirements: raid-den-plus/requirements.md
+      - FAQ & Troubleshooting:
+          - Common Questions: raid-den-plus/faq.md
+          - Fixing Problems: raid-den-plus/troubleshooting.md

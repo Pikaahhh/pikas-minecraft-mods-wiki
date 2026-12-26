@@ -1,0 +1,1202 @@
+/* Minecraft look: the game's own font, buttons, header lines and the 1.21 menu style (blurred world behind a dark
+   layer). Font built from the game's bitmap font, textures from the game jar. */
+@font-face {
+  font-family: "HW Minecraft";
+  src: url("../assets/fonts/minecraft.woff") format("woff");
+  font-display: swap;
+}
+
+:root {
+  --mc-font: "HW Minecraft", monospace;
+  --mc-shadow: 0.125em 0.125em 0 #3f3f3f;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 0;
+  --md-default-bg-color: #141414;
+  --md-default-fg-color--light: rgba(255, 255, 255, 0.62);
+  --md-typeset-color: #e8e8e8;
+  --md-primary-fg-color: #000;
+  --md-primary-fg-color--light: #2b2b2b;
+  --md-primary-fg-color--dark: #000;
+  --md-accent-fg-color: #ffff55;
+  --md-accent-fg-color--transparent: rgba(255, 255, 85, 0.1);
+  --md-typeset-a-color: #55ffff;
+  --md-code-bg-color: rgba(0, 0, 0, 0.55);
+  --mc-table-head: rgba(0, 0, 0, 0.6);
+  --mc-table-bg: rgba(0, 0, 0, 0.3);
+}
+
+body[data-md-color-scheme="slate"] {
+  background: #101010;
+}
+
+
+/* Header and footer with the game's separator lines */
+.md-header {
+  background: rgba(0, 0, 0, 0.75);
+  box-shadow: none;
+}
+
+.md-header::after,
+.md-footer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-size: 64px 4px;
+  image-rendering: pixelated;
+}
+
+.md-header::after {
+  bottom: -4px;
+  background-image: url("../assets/gui/header_separator.png");
+}
+
+.md-footer {
+  position: relative;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.md-footer::before {
+  top: -4px;
+  background-image: url("../assets/gui/footer_separator.png");
+}
+
+.md-footer-meta {
+  background: transparent;
+}
+
+.md-header__topic,
+.md-footer__title {
+  font-family: var(--mc-font);
+  font-size: 16px;
+  font-weight: normal;
+  text-shadow: var(--mc-shadow);
+}
+
+/* The logo; ogerpon.js lays the moving one over it */
+.md-header__button.md-logo {
+  position: relative;
+  margin: 0 0.3rem 0 0;
+  padding: 0;
+}
+
+.md-header__button.md-logo:hover {
+  opacity: 1;
+}
+
+.md-header__button.md-logo img {
+  width: 2.27rem;
+  height: 2.4rem;
+}
+
+.ogerpon {
+  position: absolute;
+  inset: 0;
+}
+
+.is-alive img {
+  opacity: 0;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-header__inner {
+    height: 3.8rem;
+  }
+
+  .md-header__button.md-logo img {
+    width: 3.43rem;
+    height: 3.63rem;
+  }
+
+  .md-header__topic,
+  .md-header__title {
+    line-height: 3.8rem;
+    height: 3.8rem;
+  }
+
+  .md-header__topic {
+    font-size: 20px;
+  }
+
+  .md-sidebar {
+    top: 3.8rem;
+  }
+
+  .md-typeset :target,
+  .md-typeset [id]:is(h2, h3, h4) {
+    scroll-margin-top: 4.8rem;
+  }
+}
+
+.md-search__input {
+  border-radius: 0;
+  background: #000;
+  box-shadow: inset 0 0 0 2px #a0a0a0;
+}
+
+.md-search__input:hover,
+.md-search__input:focus {
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* Headings in the game's font with its text shadow; underline as the game draws it */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--mc-font);
+  font-weight: normal;
+  letter-spacing: 0;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.md-typeset :is(h1, h2, h3, h4) {
+  text-shadow: var(--mc-shadow);
+}
+
+.md-typeset h1 {
+  font-size: 32px;
+}
+
+.md-typeset h2 {
+  font-size: 24px;
+}
+
+.md-typeset h3,
+.md-typeset h4 {
+  font-size: 16px;
+}
+
+
+/* Side menus: section names in the game's font */
+.md-nav__title,
+.md-nav__item--section > .md-nav__link {
+  font-family: var(--mc-font);
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.md-sidebar .md-nav__title {
+  background: none;
+  box-shadow: none;
+  text-shadow: var(--mc-shadow);
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__title {
+    display: none;
+  }
+}
+
+.md-nav__link--active,
+.md-nav__link:is(:focus, :hover) {
+  color: var(--md-accent-fg-color);
+}
+
+/* Buttons are the game's button */
+.md-typeset .md-button,
+.md-typeset .md-button--primary {
+  font-family: var(--mc-font);
+  font-size: 16px;
+  font-weight: normal;
+  color: #fff;
+  text-shadow: var(--mc-shadow);
+  background: none;
+  border: 6px solid transparent;
+  border-radius: 0;
+  border-image: url("../assets/gui/button.png") 3 fill / 6px stretch;
+  image-rendering: pixelated;
+  padding: 0.3em 1em;
+}
+
+.md-typeset .md-button:is(:focus, :hover) {
+  color: #ffffa0;
+  background: none;
+  border-color: transparent;
+  border-image-source: url("../assets/gui/button_highlighted.png");
+}
+
+/* Notes and warnings look like the game's item tooltips */
+.md-typeset .admonition,
+.md-typeset details {
+  border: 2px solid transparent;
+  border-image: linear-gradient(#5000ff, #28007f) 1;
+  border-radius: 0;
+  background: rgba(16, 0, 16, 0.94);
+  box-shadow: 0 0 0 2px rgba(16, 0, 16, 0.94);
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.md-typeset .admonition-title,
+.md-typeset summary {
+  font-family: var(--mc-font);
+  font-size: 16px;
+  font-weight: normal;
+  background: none !important;
+  padding-left: 0.6rem !important;
+  text-shadow: var(--mc-shadow);
+  border: 0;
+}
+
+.md-typeset .admonition-title::before,
+.md-typeset summary::before {
+  display: none;
+}
+
+.md-typeset .admonition.note > .admonition-title {
+  color: #55ffff;
+}
+
+.md-typeset .admonition.warning > .admonition-title {
+  color: #ffaa00;
+}
+
+.md-typeset .admonition a {
+  color: #55ffff;
+}
+
+/* Tables and pictures get the game's hard dark frames, no rounded corners */
+.md-typeset table:not([class]) {
+  border-radius: 0;
+  border: 2px solid #000;
+  background: var(--mc-table-bg);
+}
+
+.md-typeset table:not([class]) th {
+  font-family: var(--mc-font);
+  font-size: 16px;
+  font-weight: normal;
+  background: var(--mc-table-head);
+  color: #fff;
+  text-shadow: var(--mc-shadow);
+}
+
+.md-typeset pre > code,
+.md-typeset code {
+  border-radius: 0;
+}
+
+.md-typeset pre > code {
+  box-shadow: inset 0 0 0 2px #000;
+}
+
+/* Home page */
+.hw-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.hw-feature {
+  border: 2px solid #000;
+  background: var(--mc-table-bg);
+}
+
+.md-typeset .hw-feature img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 2px solid #000;
+}
+
+.md-typeset .hw-feature p {
+  margin: 0.8rem 1rem 1rem;
+}
+
+.md-typeset .hw-feature p:has(img) {
+  margin: 0;
+}
+
+/* Recipe pictures: the game's recipe area, with hover names over the slots */
+.md-typeset .mc-recipe {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  margin: 0.4rem 0 1rem;
+  line-height: 0;
+}
+
+.md-typeset .mc-recipe p {
+  margin: 0;
+}
+
+.md-typeset .mc-recipe img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.md-typeset .mc-slot {
+  position: absolute;
+}
+
+.md-typeset .mc-slot:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.md-typeset .mc-anim .mc-frame {
+  display: none;
+  position: relative;
+}
+
+.md-typeset .mc-anim .mc-frame.is-on,
+.md-typeset .mc-anim:not([data-cycling]) .mc-frame:first-child {
+  display: block;
+}
+
+.mc-tip {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+/* The page's own screenshot: blurred behind everything, sharp behind the title */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -24px;
+  z-index: -1;
+  background: center / cover;
+  filter: blur(8px) brightness(0.42);
+}
+
+.md-container {
+  position: relative;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-grid {
+    max-width: 70rem;
+  }
+
+  .md-main__inner {
+    margin-top: 1.2rem;
+    margin-bottom: 1.2rem;
+  }
+
+  /* A real height keeps the menus inside the page, so they stop where it ends instead of going behind the footer */
+  .md-sidebar {
+    align-self: flex-start;
+    height: auto;
+    padding: 0;
+    top: 4.3rem;
+  }
+
+  .md-sidebar__scrollwrap {
+    background: rgba(16, 16, 16, 0.88);
+    border: 2px solid #000;
+    padding: 0.5rem 0;
+    margin: 0;
+    height: auto !important;
+    max-height: calc(100vh - 5.6rem);
+  }
+
+  .md-sidebar--secondary:has(.md-nav--secondary:empty) .md-sidebar__scrollwrap {
+    display: none;
+  }
+
+  .md-content {
+    margin: 0 0.8rem;
+  }
+
+  .md-content__inner {
+    margin: 0 !important;
+  }
+}
+
+.md-content {
+  min-width: 0;
+  background: rgba(16, 16, 16, 0.92);
+  border: 2px solid #000;
+}
+
+.md-content__inner {
+  padding: 0 1.4rem 1.2rem;
+}
+
+.md-content__inner::before {
+  display: none;
+}
+
+.md-content__inner > h1,
+.md-typeset .hw-hero {
+  margin: 0 -1.4rem 1.2rem;
+  padding: 9.5rem 1.4rem 0.9rem;
+  background-size: cover;
+  border-bottom: 2px solid #000;
+}
+
+.md-typeset .md-content__inner > h1,
+.md-content__inner.md-typeset > h1,
+.md-typeset .hw-hero h1 {
+  font-size: 48px;
+  line-height: 1.1;
+  color: #fff;
+}
+
+.md-typeset .hw-hero {
+  padding-top: 13rem;
+}
+
+.md-typeset .hw-hero h1 {
+  margin: 0;
+}
+
+.page-icon {
+  display: inline-block;
+  margin-right: 14px;
+  vertical-align: -6px;
+}
+
+.page-icon img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  image-rendering: pixelated;
+}
+
+.md-content__inner > h1 .headerlink {
+  position: absolute;
+}
+
+/* Section headings: a line across, like the game draws under its menus */
+.md-typeset h2 {
+  margin-top: 1.8rem;
+  padding-bottom: 8px;
+  background: url("../assets/gui/header_separator.png") 0 100% / 64px 4px repeat-x;
+  image-rendering: pixelated;
+  overflow: hidden;
+}
+
+.md-typeset h3 {
+  color: #ffff55;
+  text-shadow: 0.125em 0.125em 0 #3f3f15;
+}
+
+/* Side menu: an item for each section */
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  color: #fff;
+  text-shadow: var(--mc-shadow);
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.md-nav--primary .md-nav__item--section .md-nav__item--section > .md-nav__link::before {
+  content: "";
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: var(--item) center / 32px no-repeat;
+  image-rendering: pixelated;
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:nth-child(4) { --item: url("../assets/icons/distortion_splicer.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:nth-child(5) { --item: url("../assets/icons/ender_eye.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:nth-child(6) { --item: url("../assets/icons/nether_star.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:nth-child(7) { --item: url("../assets/icons/command_block.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:nth-child(8) { --item: url("../assets/icons/book.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) > .md-nav > .md-nav__list > .md-nav__item:nth-child(9) { --item: url("../assets/icons/oak_sign.png"); }
+
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3) > .md-nav > .md-nav__list > .md-nav__item:nth-child(3) { --item: url("../assets/icons/den_tera.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3) > .md-nav > .md-nav__list > .md-nav__item:nth-child(4) { --item: url("../assets/icons/command_block.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3) > .md-nav > .md-nav__list > .md-nav__item:nth-child(5) { --item: url("../assets/icons/book.png"); }
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3) > .md-nav > .md-nav__list > .md-nav__item:nth-child(6) { --item: url("../assets/icons/oak_sign.png"); }
+
+/* Wide enough for every name to fit on one line */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    width: 14.8rem;
+  }
+
+  .md-sidebar--primary .md-sidebar__inner {
+    padding-right: 0 !important;
+  }
+}
+
+/* The game's font sits high in its line, so its middle is lower than the text's */
+.md-nav--primary .md-nav__item--section .md-nav__item--section > .md-nav__link > .md-ellipsis {
+  line-height: 1;
+  padding-top: 2px;
+}
+
+/* Each mod's picture on its tab */
+.md-tabs__link {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.md-tabs__item:nth-child(n + 2) .md-tabs__link::before {
+  content: "";
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  background: var(--mod) center / contain no-repeat;
+  border: 2px solid #000;
+}
+
+.md-tabs__item:nth-child(2) { --mod: url("../assets/logo.png"); }
+.md-tabs__item:nth-child(3) { --mod: url("../assets/rdp-logo.png"); }
+
+/* A tab for each mod */
+.md-tabs {
+  background: rgba(0, 0, 0, 0.8);
+  border-bottom: 2px solid #000;
+}
+
+.md-tabs__list {
+  gap: 4px;
+  margin: 0;
+  contain: none;
+}
+
+.md-tabs__item {
+  height: auto;
+  padding: 0;
+}
+
+.md-tabs__link {
+  margin: 0;
+  padding: 10px 14px;
+  font: 16px/1.2 var(--mc-font);
+  color: #fff;
+  opacity: 1;
+  text-shadow: var(--mc-shadow);
+}
+
+.md-tabs__link:is(:hover, :focus) {
+  color: #ffff55;
+}
+
+/* The taller header makes the theme hide the tabs as if the page was scrolled */
+.md-tabs[hidden] {
+  pointer-events: auto;
+}
+
+.md-tabs[hidden] .md-tabs__link {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+.md-tabs__item--active .md-tabs__link {
+  box-shadow: inset 0 -3px 0 #fff;
+}
+
+.md-nav__link--active {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.md-sidebar .md-nav__title {
+  color: #fff;
+}
+
+/* Quick facts, top right of a page */
+.md-typeset .infobox {
+  float: right;
+  width: 15.5rem;
+  margin: 0 0 1rem 1.4rem;
+  background: rgba(0, 0, 0, 0.55);
+  border: 2px solid #000;
+}
+
+.md-typeset .infobox .title {
+  margin: 0;
+  padding: 7px 12px;
+  font: 16px/1.4 var(--mc-font);
+  text-shadow: var(--mc-shadow);
+  background: rgba(0, 0, 0, 0.6);
+  border-bottom: 2px solid #000;
+}
+
+.md-typeset .infobox img {
+  display: block;
+  width: 100%;
+  height: 11rem;
+  padding: 10px;
+  object-fit: contain;
+  border: 0;
+  border-bottom: 2px solid #000;
+  background: radial-gradient(rgba(140, 100, 220, 0.35), rgba(0, 0, 0, 0.3) 75%);
+}
+
+.md-typeset .infobox dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  margin: 0;
+  padding: 2px 12px 4px;
+  font-size: 0.72rem;
+}
+
+.md-typeset .infobox :is(dt, dd) {
+  margin: 0;
+  padding: 7px 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.16);
+}
+
+.md-typeset .infobox dt {
+  padding-right: 14px;
+  color: #aaa;
+}
+
+.md-typeset .infobox dd {
+  text-align: right;
+  color: #ffff55;
+}
+
+.md-typeset .infobox :is(dt:last-of-type, dd:last-of-type) {
+  border: 0;
+}
+
+/* Items in inventory slots, advancements in their frames */
+.md-typeset .slot {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin: 0 2px 2px 0;
+  vertical-align: middle;
+  background: url("../assets/gui/slot.png") 0 0 / 100% 100%;
+  image-rendering: pixelated;
+}
+
+.md-typeset .slot img {
+  width: 32px;
+  height: 32px;
+}
+
+.md-typeset .frame {
+  display: inline-grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: url("../assets/gui/task_frame_obtained.png") 0 0 / 100% 100%;
+  image-rendering: pixelated;
+}
+
+.md-typeset .frame.challenge {
+  background-image: url("../assets/gui/challenge_frame_obtained.png");
+}
+
+.md-typeset .frame img {
+  width: 32px;
+  height: 32px;
+}
+
+.md-typeset tr:has(.frame) td {
+  vertical-align: middle;
+}
+
+.md-typeset td:has(> .frame) {
+  min-width: 14rem;
+}
+
+.md-typeset table:not([class]) td {
+  border-top: 2px solid rgba(255, 255, 255, 0.12);
+}
+
+.md-typeset td code {
+  word-break: normal;
+}
+
+.md-typeset td:first-child code {
+  white-space: nowrap;
+}
+
+.md-typeset .hw-features.three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media screen and (max-width: 60em) {
+  .md-typeset .hw-features.three {
+    grid-template-columns: 1fr;
+  }
+}
+
+.md-typeset .md-button .twemoji {
+  vertical-align: middle;
+}
+
+/* Nothing to show on a page without headings */
+.md-sidebar--secondary:not(:has(.md-nav__list)) {
+  visibility: hidden;
+}
+
+/* Pokémon without a background */
+.md-typeset .mons,
+.md-typeset .slots-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 10px;
+  margin: 1rem 0;
+}
+
+.md-typeset :is(.mons, .slots-row) figure {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  border: 2px solid #000;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.md-typeset .mons img {
+  display: block;
+  width: 100%;
+  height: 9rem;
+  padding: 10px;
+  object-fit: contain;
+  background: radial-gradient(rgba(140, 100, 220, 0.35), transparent 75%);
+}
+
+.md-typeset :is(.mons, .slots-row) figcaption {
+  max-width: none;
+  margin: 0;
+  padding: 6px 8px;
+  font: 16px/1.3 var(--mc-font);
+  text-align: center;
+  color: #fff;
+  text-shadow: var(--mc-shadow);
+}
+
+.md-typeset .slots-row {
+  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+}
+
+.md-typeset .slots-row .slot {
+  margin: 10px 0 0;
+}
+
+.md-typeset .hw-feature.mon p > img {
+  height: 12rem;
+  padding: 12px;
+  object-fit: contain;
+  background: radial-gradient(rgba(140, 100, 220, 0.35), transparent 75%);
+}
+
+/* A wormhole's colour in front of its name */
+.md-typeset .dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+  background: var(--c);
+  border: 2px solid #000;
+  box-shadow: 0 0 6px var(--c);
+}
+
+/* Pictures of the worlds */
+.md-typeset .worlds {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 1rem 0;
+}
+
+.md-typeset .worlds figure {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  border: 2px solid #000;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.md-typeset .worlds img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.md-typeset .worlds figcaption {
+  max-width: none;
+  margin: 0;
+  padding: 6px 8px;
+  font: 16px/1.3 var(--mc-font);
+  text-align: left;
+  color: #fff;
+  text-shadow: var(--mc-shadow);
+}
+
+.md-typeset .md-content__inner img,
+.md-typeset p > img {
+  border: 2px solid #000;
+}
+
+.md-typeset .hw-feature p img {
+  border-width: 0 0 2px;
+}
+
+.md-typeset .worlds.two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.md-typeset .worlds figcaption small {
+  display: block;
+  margin-top: 4px;
+  font: 0.68rem/1.5 var(--md-text-font-family);
+  color: #bbb;
+  text-shadow: none;
+  opacity: 1;
+}
+
+/* Home page: the section list */
+[dir] .md-typeset .hw-sections ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+  gap: 6px 14px;
+  margin: 0;
+  list-style: none;
+}
+
+[dir] .md-typeset .hw-sections li {
+  margin: 0;
+}
+
+.md-typeset .hw-sections a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px;
+  font: 16px/1.2 var(--mc-font);
+  color: #fff;
+  text-shadow: var(--mc-shadow);
+}
+
+.md-typeset .hw-sections a:is(:hover, :focus) {
+  color: #ffff55;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Bottom of the page */
+.credits {
+  padding: 0.8rem;
+  font-size: 0.65rem;
+  text-align: center;
+  color: #bbb;
+}
+
+.credits p {
+  margin: 0.2rem 0;
+  text-wrap: balance;
+}
+
+.credits .official {
+  font: 16px/1.4 var(--mc-font);
+  color: #fff;
+}
+
+.credits a {
+  text-decoration: underline;
+}
+
+.md-footer-meta__inner {
+  justify-content: center;
+}
+
+.md-footer-meta .md-copyright {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0.6rem;
+  text-align: center;
+}
+
+.md-footer-meta .credits {
+  max-width: none;
+  margin: 0;
+}
+
+@media screen and (max-width: 60em) {
+  .md-typeset .worlds {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-content {
+    border-width: 0;
+  }
+
+  .md-content__inner {
+    margin: 0 !important;
+    padding: 0 0.8rem 1rem;
+  }
+
+  .md-content__inner > h1,
+  .md-typeset .hw-hero {
+    margin: 0 -0.8rem 1rem;
+    padding: 7.5rem 0.8rem 0.7rem;
+  }
+
+  .md-content__inner.md-typeset > h1,
+  .md-typeset .hw-hero h1 {
+    font-size: 32px;
+  }
+
+  .md-typeset .headerlink {
+    display: none;
+  }
+
+  .md-main__inner {
+    margin-top: 0;
+  }
+
+  .page-icon,
+  .page-icon img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .page-icon {
+    margin-right: 10px;
+    vertical-align: -4px;
+  }
+
+  .md-typeset .infobox {
+    float: none;
+    width: auto;
+    margin: 0 0 1rem;
+  }
+}
+
+/* Home page: a box for each mod */
+.md-typeset .hw-hero {
+  position: relative;
+}
+
+.md-typeset .hw-feature h3 {
+  margin: 0.8rem 1rem 0;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.md-typeset .hw-feature h3 a:not(.headerlink) {
+  color: inherit;
+}
+
+/* The whole box is the button: its title, or the link its text starts with */
+.hw-feature:is(:has(h3), :has(p > a:first-child)) {
+  position: relative;
+}
+
+.md-typeset .hw-feature h3 a:not(.headerlink)::after,
+.md-typeset .hw-feature p > a:first-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.md-typeset .hw-feature h3 a:not(.headerlink):focus-visible,
+.md-typeset .hw-feature p > a:first-child:focus-visible {
+  outline: none;
+}
+
+.hw-feature:is(:has(h3), :has(p > a:first-child)):is(:hover, :focus-within) {
+  outline: 3px solid #fff;
+}
+
+/* Other links in the box still go to their own page */
+.md-typeset .hw-feature p > a:not(:first-child) {
+  position: relative;
+  z-index: 1;
+}
+
+.md-typeset .hw-feature h3 .headerlink {
+  display: none;
+}
+
+.md-typeset .hw-soon {
+  display: grid;
+  place-items: center;
+  min-height: 10rem;
+}
+
+.md-typeset .hw-soon h3 {
+  margin: 0;
+  font-size: 24px;
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  color: #ff5555;
+  text-shadow: 0.125em 0.125em 0 #3f1515;
+}
+
+/* Ogerpon working on the COMING SOON sign */
+.md-typeset .hw-soon {
+  overflow: hidden;
+}
+
+.hw-soon h3 {
+  transform-origin: 100% 50%;
+}
+
+.builder {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.builder div {
+  position: absolute;
+  left: 0;
+  will-change: transform;
+}
+
+.builder i,
+.builder b {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* Turned as a picture, so the pixels of the letter don't come apart */
+.builder b {
+  will-change: transform;
+  white-space: pre;
+}
+
+/* Screenshots, three to a row (two on phones), filling their boxes */
+.md-typeset .photos {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.md-typeset .photos img {
+  height: auto;
+  aspect-ratio: 1;
+  padding: 0;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .photos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Long lines wrap on phones, so the comments on the end can be read */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset pre > code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* The Gigantamax bosses: smaller, more to a row */
+.md-typeset .worlds.gmax {
+  grid-template-columns: repeat(auto-fill, minmax(7.6rem, 1fr));
+}
+
+/* Ogerpon's other spots: the 404 page, empty searches and the footer */
+.lost,
+.nothing-found > div,
+.sitter {
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.lost {
+  flex: none;
+  width: 9rem;
+  aspect-ratio: 200 / 220;
+  margin: 0 auto calc(-1.2rem - 9rem * 0.026);
+}
+
+@media screen and (min-width: 45em) {
+  .not-found {
+    display: flex;
+    align-items: flex-end;
+    gap: 1.2rem;
+  }
+
+  .not-found > :first-child {
+    flex: 1;
+    align-self: center;
+  }
+
+  .lost {
+    margin-right: 0.8rem;
+  }
+}
+
+/* Nothing to list in the side menus there */
+.md-container:has(.lost) .md-sidebar {
+  display: none;
+}
+
+.nothing-found {
+  height: 7.14rem;
+  margin: 0.4rem 0;
+  overflow: hidden;
+}
+
+.nothing-found > div {
+  width: 10rem;
+  aspect-ratio: 217 / 155;
+}
+
+.sitter {
+  position: absolute;
+  z-index: 1;
+  right: 0.8rem;
+  width: 6.6rem;
+  height: 6.18rem;
+  top: calc(-4px - 6.18rem * 0.775);
+}
+
+/* Room for her above the footer, and for her legs over it */
+.has-sitter .md-content__inner {
+  padding-bottom: 5.2rem;
+}
+
+.has-sitter .md-footer-meta {
+  padding-top: 1.2rem;
+}
+
+/* With a side menu on the right, she sits under that instead */
+@media screen and (min-width: 60em) {
+  .has-sitter .md-content__inner {
+    padding-bottom: 1.2rem;
+  }
+
+  .has-sitter .md-sidebar--secondary {
+    margin-bottom: 4rem;
+  }
+}
+
+@media screen and (min-width: 60em) and (max-width: 76.2344em) {
+  .has-sitter .md-main__inner {
+    margin-bottom: 5.2rem;
+  }
+}
+
+@media screen and (min-width: 90em) {
+  .has-sitter .md-footer-meta {
+    padding-top: 0;
+  }
+}
+
+/* the long move lists: keep "(Z-A)" on one line */
+.nobreak{white-space:nowrap}
+/* Tables in a drop-down: the same gap on every side, and columns only as wide as they need so they fit */
+.md-typeset details .md-typeset__scrollwrap{margin:.7rem 0}
+.md-typeset details .md-typeset__table{display:block;margin:0;padding:0}
+.md-typeset details .md-typeset__table table{display:table;width:100%;margin:0}
+.md-typeset details table:not([class]) th{min-width:0;padding:.6rem .5rem}
+.md-typeset details table:not([class]) td{padding:.5rem}
+.md-typeset details td:nth-child(7):last-child{min-width:8rem}
+.md-typeset details table:not([class]) tr:has(> :nth-child(9)) > *{padding-left:.25rem;padding-right:.25rem}

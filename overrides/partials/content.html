@@ -1,0 +1,8 @@
+{% set icon = config.extra.page_icons[page.file.src_uri] %}
+{% if icon and "<h1" in page.content %}
+  {% set parts = page.content.split("<h1", 1) %}
+  {% set rest = parts[1].split(">", 1) %}
+  {{ parts[0] }}<h1{{ rest[0] }}><span class="page-icon"><img src="{{ ('assets/' ~ icon) | url }}" alt=""></span>{{ rest[1] }}
+{% else %}
+  {{ page.content }}
+{% endif %}

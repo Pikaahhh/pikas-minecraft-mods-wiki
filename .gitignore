@@ -1,0 +1,4 @@
+site/
+editor/
+*.lnk
+__pycache__/

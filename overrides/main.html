@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% set banner = config.extra.page_banners[page.file.src_uri] if page else none %}
+  {% set banner = (banner or "cliff").split(" ") %}
+  {% set picture = ('assets/banners/' ~ banner[0] ~ '.jpg') | url %}
+  <style>
+    body::before { background-image: url("{{ picture }}"); }
+    .md-content__inner > h1, .md-typeset .hw-hero { background-image: linear-gradient(#0000 45%, #000b), url("{{ picture }}"); background-position: 50% {{ banner[1] or "50%" }}; }
+    @media screen and (min-width: 60em) { .md-typeset .hw-hero { background-image: linear-gradient(90deg, #000c, #0008 35%, #0000 62%), url("{{ picture }}"); } }
+  </style>
+{% endblock %}
