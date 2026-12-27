@@ -90,7 +90,13 @@ boss and all of their moves [here](mega-bosses.md). Here are a few examples:
 
 Higher [star levels](star-levels.md) allow for stronger bosses.
 
-Baxcalibur, Magearna and Zeraora only appear if you have a mod that adds them, such as AllTheMons x Mega Showdown.
+Some bosses require another mod to appear:
+
+| Boss | What you'll need |
+|---|---|
+| Darkrai, Heatran, Tatsugiri and Zygarde | [Navas ZA Megas](https://modrinth.com/mod/navas-zamega) |
+| Magearna and Zeraora | [Navas ZA Megas](https://modrinth.com/mod/navas-zamega) and a mod that adds the Pokémon, such as AllTheMons x Mega Showdown |
+| Baxcalibur | A mod that adds the Pokémon, such as AllTheMons x Mega Showdown |
 
 !!! warning "Warning"
     Gardevoir, Audino and Diancie can fill your screen with a white flash for about 2 seconds. Turn on **Hide Lightning Flashes** in Minecraft's accessibility
@@ -104,9 +110,6 @@ You can catch the boss in its normal form using any Poké Ball. It has the **Rog
 outline.
 
 You'll receive its **Mega Stone** after returning to the den, along with some other [rewards](rewards.md).
-
-Tatsugiri, Darkrai, Heatran, Magearna, Zeraora and Zygarde don't have a Mega Stone in Mega Showdown. You'll need
-[Navas ZA Megas](https://modrinth.com/mod/navas-zamega) installed to receive theirs.
 
 ## Regular Battles
 

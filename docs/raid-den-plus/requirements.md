@@ -29,4 +29,5 @@ These are all optional, but Raid Den Plus has extra support for them:
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) and [PokéBelt](https://modrinth.com/mod/pokebelt-cobblemon) | Poké Balls inside them can be used to catch the boss |
 | [AllTheMons x Mega Showdown](https://modrinth.com/mod/allthemons-x-mega-showdown-legacy) | Adds Pokémon that Cobblemon doesn't have yet, so they can be raid bosses too |
 | [Cobblemon Battle Extras](https://modrinth.com/mod/cobblemon-battle-extras) | Its battle info fits in with the raid screens |
-| [Navas ZA Megas](https://modrinth.com/mod/navas-zamega) | Adds the Mega Stones for a few of the [Rogue Mega Raid](mega-raids.md#after-you-win) bosses |
+| [Navas ZA Megas](https://modrinth.com/mod/navas-zamega) | Adds 6 more [Rogue Mega Raid](mega-raids.md#the-bosses) bosses, along with their Mega Stones |
+| [Radical Cobblemon Trainers](https://modrinth.com/mod/rctmod) | Its level cap applies to [raids](settings.md#config-file) as well |

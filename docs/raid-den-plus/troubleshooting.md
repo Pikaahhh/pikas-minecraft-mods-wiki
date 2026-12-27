@@ -23,6 +23,13 @@ Terastallising requires a Tera Orb. You'll also need to use 3 moves or Cheers fi
 Dynamaxing requires a Dynamax Band. Only one player can Dynamax each raid, with the chance to do so moving between players each turn. You can
 learn more about it [here](max-raids.md#dynamaxing).
 
+### "This Pokémon is above your level cap"
+
+If you have Radical Cobblemon Trainers installed, Pokémon above your level cap can't be used in raids. You'll need to raise your cap or choose
+a different one. You won't be able to join if this is your whole party.
+
+This can be turned off with [`followRctLevelCap`](settings.md#config-file).
+
 ### I can't run from the battle
 
 In Tera and Max Raids, running is only available if there are no other players in the raid.

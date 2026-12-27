@@ -123,6 +123,17 @@ Only use whole numbers for `after` and `repeat`, otherwise the raid won't start.
 
 For example, `"health_multi": 40` doubles the health of a 5 star boss. It has to be a whole number.
 
+## Requiring Another Mod
+
+If your boss's Mega Evolution comes from another mod, add `needs_mega` so it only appears when that mod is installed. Otherwise, it'll show up in its
+normal form:
+
+```json
+"needs_mega": ["zamega:heatranite"]
+```
+
+This is the name of its Mega Stone. If you list more than one, only one of them needs to exist.
+
 ## Its Arena
 
 An arena is picked automatically based on the Pokémon, or the first type of its normal form. To choose one yourself, use `den`:

@@ -33,7 +33,7 @@ Pokémon with you.
 
 </div>
 
-It also adds [animations](move-animations.md) to 683 moves, which play in every battle.
+It also adds [animations](move-animations.md) to 684 moves, along with unique ones for Pokémon with signature moves. These play in every battle.
 
 If this is your first time playing, you can learn how to start a raid [here](getting-started.md).
 

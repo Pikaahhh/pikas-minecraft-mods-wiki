@@ -75,6 +75,7 @@ extra:
     raid-den-plus/custom-mega-moves.md: icons/den_mega.png
     credits.md: icons/book.png
     raid-den-plus/raid-rewards.md: icons/gold_ingot.png
+    raid-den-plus/addons.md: icons/command_block.png
     raid-den-plus/requirements.md: icons/iron_pickaxe.png
     raid-den-plus/faq.md: icons/oak_sign.png
     raid-den-plus/troubleshooting.md: icons/spyglass.png
@@ -101,6 +102,7 @@ extra:
     raid-den-plus/custom-mega-moves.md: rdp-mega-den 55%
     raid-den-plus/datapacks.md: rdp-dens 62%
     raid-den-plus/raid-rewards.md: rdp-tera-catch-1 45%
+    raid-den-plus/addons.md: rdp-mega-den 55%
     raid-den-plus/requirements.md: rdp-max-den 80%
     raid-den-plus/faq.md: rdp-tera-lobby 50%
     raid-den-plus/troubleshooting.md: rdp-dens 70%
@@ -215,6 +217,7 @@ nav:
           - Custom Mega Raid Boss: raid-den-plus/custom-mega-boss.md
           - Custom Mega Moves: raid-den-plus/custom-mega-moves.md
           - Raid Rewards: raid-den-plus/raid-rewards.md
+          - Making An Addon: raid-den-plus/addons.md
       - Reference:
           - Raid Dens On Maps: raid-den-plus/maps.md
           - Rewards: raid-den-plus/rewards.md

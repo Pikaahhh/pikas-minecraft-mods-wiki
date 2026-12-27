@@ -21,6 +21,7 @@ These can be found in `config/raid_den_plus.json`.
 | `rogueMarkGlow` | `true` | Shows a glowing outline around Pokémon with the Rogue Mark. This is set by each player, and doesn't require a restart. |
 | `otherPackLegendaries` | `true` | Keeps the star level other datapacks give their Legendary bosses. This is set by the server, and requires a restart. |
 | `zaBattleInMegaRaid` | `enable` | `disable` uses regular Cobblemon battles in [Rogue Mega Raids](mega-raids.md) instead of real time ones. The host's setting is used for the raid, and it doesn't require a restart. |
+| `followRctLevelCap` | `true` | Pokémon above your [Radical Cobblemon Trainers](https://modrinth.com/mod/rctmod) level cap can't be used in raids. This only shows up if you have that mod installed. This is set by the server, and doesn't require a restart. |
 
 Servers can set `zaBattleInMegaRaid` to `force_enable` or `force_disable` to choose for every player.
 

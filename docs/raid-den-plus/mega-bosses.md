@@ -108,7 +108,7 @@ Bosses attack more often once they're below half health, or if there are more pl
 
 Bosses with **(Z-A)** next to their name are based on their battles in Pokémon Legends: ZA. You can find their special moves [here](#legends-za-bosses).
 
-Baxcalibur, Magearna and Zeraora only appear if you have a mod that adds them, such as AllTheMons x Mega Showdown.
+Some of these require another mod to appear. You can see which ones [here](mega-raids.md#the-bosses).
 
 ## Special Moves
 

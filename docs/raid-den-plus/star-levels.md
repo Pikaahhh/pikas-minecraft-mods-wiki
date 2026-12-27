@@ -30,7 +30,7 @@ These can be turned off with `/gamerule sixStarRaids false`.
 7 star raids have Legendary and Mythical Pokémon. They're off by default, and can be turned on with `/gamerule sevenStarRaids true`.
 
 Celebi, Cresselia, Jirachi, Magearna, Manaphy, Pecharunt, Phione and Zeraora aren't in Cobblemon yet, so you'll need a mod that adds them such
-as AllTheMons x Mega Showdown.
+as AllTheMons x Mega Showdown. Some [Rogue Mega Raid](mega-raids.md#the-bosses) bosses require another mod as well.
 
 ??? note "Which Pokémon can be in 7 star Tera Raids?"
     Arceus, Celebi, Chi-Yu, Chien-Pao, Cobalion, Cosmoem, Cosmog, Darkrai, Deoxys, Diancie, Enamorus, Eternatus,

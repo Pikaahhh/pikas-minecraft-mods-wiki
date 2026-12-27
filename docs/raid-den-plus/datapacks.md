@@ -14,6 +14,7 @@ Raid Den Plus has support for datapacks that allow you to add your own raid boss
 | Change a move's damage, cooldown or range in Rogue Mega Raids | [Custom Mega Moves](custom-mega-moves.md) |
 | Change one of the bosses that's already there | [Below](#changing-one-of-ours) |
 | Change the rewards for each star | [Raid Rewards](raid-rewards.md) |
+| Add my own moves, special moves and animations | [Making An Addon](addons.md) |
 
 How often Raid Dens appear and the chance of each star level are changed in the settings instead. You can find those
 [here](settings.md#cobblemon-raid-dens-settings).
