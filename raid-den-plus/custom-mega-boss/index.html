@@ -2158,6 +2158,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#requiring-another-mod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requiring Another Mod
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#its-arena" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2259,6 +2270,34 @@
     
   
     Raid Rewards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Making An Addon
   
 
     
@@ -2730,6 +2769,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#requiring-another-mod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requiring Another Mod
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#its-arena" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2953,6 +3003,12 @@ to keep it.</p>
 </tbody>
 </table>
 <p>For example, <code>"health_multi": 40</code> doubles the health of a 5 star boss. It has to be a whole number.</p>
+<h2 id="requiring-another-mod">Requiring Another Mod<a class="headerlink" href="#requiring-another-mod" title="Permanent link">&para;</a></h2>
+<p>If your boss's Mega Evolution comes from another mod, add <code>needs_mega</code> so it only appears when that mod is installed. Otherwise, it'll show up in its
+normal form:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"needs_mega"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"zamega:heatranite"</span><span class="p">]</span>
+</code></pre></div>
+<p>This is the name of its Mega Stone. If you list more than one, only one of them needs to exist.</p>
 <h2 id="its-arena">Its Arena<a class="headerlink" href="#its-arena" title="Permanent link">&para;</a></h2>
 <p>An arena is picked automatically based on the Pokémon, or the first type of its normal form. To choose one yourself, use <code>den</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">"den"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"raid_den_plus:raid_den/mega_lava"</span><span class="p">]</span>
