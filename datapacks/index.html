@@ -1121,6 +1121,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#blocks-in-hyperspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocks In Hyperspace
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#if-it-isnt-working" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1347,6 +1358,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="custom-wormholes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom Wormholes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1537,6 +1576,34 @@
     
   
     Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resource-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resource Packs
   
 
     
@@ -2788,6 +2855,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#blocks-in-hyperspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocks In Hyperspace
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#if-it-isnt-working" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2906,9 +2984,22 @@ worlds. They work in your own worlds and on servers.</p>
 <td>Make my own world for an Ultra Beast</td>
 <td><a href="ultra-beast-worlds/">Ultra Beast Worlds</a></td>
 </tr>
+<tr>
+<td>Change the colour of a wormhole</td>
+<td><a href="custom-wormholes/#changing-a-colour">Custom Wormholes</a></td>
+</tr>
+<tr>
+<td>Add a wormhole and choose where it leads</td>
+<td><a href="custom-wormholes/#adding-a-wormhole">Custom Wormholes</a></td>
+</tr>
+<tr>
+<td>Choose which blocks aren't copied into Hyperspace</td>
+<td><a href="#blocks-in-hyperspace">Blocks In Hyperspace</a></td>
+</tr>
 </tbody>
 </table>
-<p>Odds can be changed in the <a href="../settings/">settings</a> without needing a datapack.</p>
+<p>Odds can be changed in the <a href="../settings/">settings</a> without needing a datapack. To change how the Ultra Warp Ride looks, use a
+<a href="../resource-packs/">resource pack</a> instead.</p>
 <h2 id="making-a-datapack">Making A Datapack<a class="headerlink" href="#making-a-datapack" title="Permanent link">&para;</a></h2>
 <p>A datapack is a folder with some files in it. To make one:</p>
 <ol>
@@ -3007,6 +3098,16 @@ load.</p>
 <td>Replaces it</td>
 </tr>
 <tr>
+<td><a href="custom-wormholes/">Wormholes</a></td>
+<td><code>data/&lt;namespace&gt;/hyperspace_wormholes/wormholes/&lt;name&gt;.json</code></td>
+<td>Changes its colour</td>
+</tr>
+<tr>
+<td><a href="#blocks-in-hyperspace">Blocks not copied into Hyperspace</a></td>
+<td><code>data/hyperspace_wormholes/tags/block/not_copied.json</code></td>
+<td>Adds to it</td>
+</tr>
+<tr>
 <td><a href="ultra-beast-worlds/#progression-battles">Miniboss battle spots</a></td>
 <td><code>data/&lt;namespace&gt;/miniboss_stages/&lt;name&gt;.json</code></td>
 <td>Replaces it</td>
@@ -3031,11 +3132,33 @@ load.</p>
 <li>Run <code>/reload</code>.</li>
 <li>Run <code>/datapack list</code> and make sure yours is there.</li>
 </ol>
-<p>New Ultra Beast worlds require a restart instead of <code>/reload</code>.</p>
+<p>New Ultra Beast worlds and other dimensions require a restart instead of <code>/reload</code>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Datapacks only need to be installed on the server. Players don't need to download anything to join.</p>
 </div>
+<h2 id="blocks-in-hyperspace">Blocks In Hyperspace<a class="headerlink" href="#blocks-in-hyperspace" title="Permanent link">&para;</a></h2>
+<p>Hyperspace is a copy of the land surrounding the distortion. You can choose which blocks are left out of it, such as valuable blocks or ones
+from other mods:</p>
+<p><code>data/hyperspace_wormholes/tags/block/not_copied.json</code></p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"replace"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"values"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="s2">"minecraft:diamond_block"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"minecraft:netherite_block"</span><span class="p">,</span>
+<span class="w">    </span><span class="s2">"#minecraft:candles"</span><span class="p">,</span>
+<span class="w">    </span><span class="p">{</span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"othermod:machine"</span><span class="p">,</span><span class="w"> </span><span class="nt">"required"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+<ul>
+<li><code>replace</code> set to <code>false</code> adds your blocks to the mod's list, while <code>true</code> replaces it.</li>
+<li>Block tags can be used by putting <code>#</code> in front of them.</li>
+<li>Set <code>required</code> to <code>false</code> for blocks from other mods. Otherwise, the whole list won't load if that mod isn't installed.</li>
+</ul>
+<p>By default, this has portals, fire, Respawn Anchors, Healing Machines and PCs. Chests and any other blocks that store something or open a menu are
+never copied, so they don't need to be added.</p>
+<p>Run <code>/reload</code> to apply your changes. This only affects new trips.</p>
 <h2 id="if-it-isnt-working">If It Isn't Working<a class="headerlink" href="#if-it-isnt-working" title="Permanent link">&para;</a></h2>
 <h3 id="its-not-in-datapack-list">It's not in <code>/datapack list</code><a class="headerlink" href="#its-not-in-datapack-list" title="Permanent link">&para;</a></h3>
 <ul>

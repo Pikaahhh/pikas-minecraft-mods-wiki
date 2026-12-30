@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://pikaahhh.github.io/pikas-minecraft-mods-wiki/commands/">
       
       
-        <link rel="prev" href="../settings/">
+        <link rel="prev" href="../resource-packs/">
       
       
         <link rel="next" href="../requirements/">
@@ -1170,6 +1170,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../datapacks/custom-wormholes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom Wormholes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1362,6 +1390,34 @@
     
   
     Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resource-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resource Packs
   
 
     
@@ -2897,7 +2953,7 @@
 <tbody>
 <tr>
 <td><code>/wormhole create [destination]</code></td>
-<td>Opens a wormhole 12 blocks in front of you that anyone can enter. It closes once someone does, unless you're in Ultra Space. Starts an Ultra Warp Ride if you leave out the destination, and gives you a Pokémon to ride if you don't have one.</td>
+<td>Opens a wormhole 12 blocks in front of you that anyone can enter. It closes once someone does, unless you're in Ultra Space, and disappears if the world or server restarts. Starts an Ultra Warp Ride if you leave out the destination, and gives you a Pokémon to ride if you don't have one.</td>
 </tr>
 <tr>
 <td><code>/wormhole clearCooldown</code></td>
@@ -2927,6 +2983,7 @@
   <code>ultra_ruin</code> and <code>ultra_forest</code>.</li>
 <li><strong>Ultra Space Wilds:</strong> <code>cliff</code>, <code>crag</code>, <code>cave</code> and <code>water</code>.</li>
 <li><strong>Your own worlds</strong>, using their name.</li>
+<li><strong>Worlds that <a href="../datapacks/custom-wormholes/">custom wormholes</a> lead to</strong>, using the dimension's name without its namespace.</li>
 </ul>
 <p>Options can be added to the end of a destination in square brackets:</p>
 <table>
@@ -3066,8 +3123,32 @@ the world you're in.</p>
 <td>Sets where the Ultra Beast appears to your current position.</td>
 </tr>
 <tr>
+<td><code>/ultraworld setUltraBeastFacing</code></td>
+<td>Sets the direction the Ultra Beast faces to the direction you're facing.</td>
+</tr>
+<tr>
+<td><code>/ultraworld setUltraBeastFacing normal</code></td>
+<td>Makes the Ultra Beast face whoever arrives again.</td>
+</tr>
+<tr>
 <td><code>/ultraworld setWormhole</code></td>
 <td>Sets where the wormhole home appears to your current position.</td>
+</tr>
+<tr>
+<td><code>/ultraworld setSpawning &lt;true&#124;false&gt;</code></td>
+<td>Sets whether Pokémon and mobs naturally spawn. Off by default.</td>
+</tr>
+<tr>
+<td><code>/ultraworld setWeather &lt;true&#124;false&gt;</code></td>
+<td>Sets whether it can rain or thunder. Off by default.</td>
+</tr>
+<tr>
+<td><code>/ultraworld setTime &lt;time&gt;</code></td>
+<td>Sets a fixed time. This can be <code>day</code>, <code>noon</code>, <code>night</code>, <code>midnight</code> or a number from 0 to 23999.</td>
+</tr>
+<tr>
+<td><code>/ultraworld setTime normal</code></td>
+<td>Lets time pass normally again.</td>
 </tr>
 <tr>
 <td><code>/ultraworld addBoss &lt;boss&gt;</code></td>
@@ -3079,7 +3160,7 @@ the world you're in.</p>
 </tr>
 <tr>
 <td><code>/ultraworld addWall &lt;from&gt; &lt;to&gt;</code></td>
-<td>Adds a flat, invisible wall between two corners.</td>
+<td>Adds a flat, invisible wall between two corners. <a href="../datapacks/ultra-beast-worlds/#ultra-barriers">Ultra Barriers</a> can be used instead.</td>
 </tr>
 <tr>
 <td><code>/ultraworld removeWall</code></td>
