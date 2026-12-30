@@ -5,7 +5,7 @@
 ### Where do I find Spatial Distortions?
 
 They appear on cliffs, hills and buildings in the Overworld, 64 to 160 blocks away from you. They won't appear underground. You can find
-them easier with Xaero's Minimap & World Map or JourneyMap installed.
+them easier with Xaero's Minimap & World Map, JourneyMap or Diorama installed.
 
 ### How do I get a Hoopa?
 
@@ -56,6 +56,6 @@ Use `/gamerule distortionAvoidBases true`.
 Yes. Legendary Pokémon with a shrine don't appear in Hyperspace, but can still be found through wormholes. To turn off
 every Legendary Pokémon from wormholes, use `/gamerule enableLegendaryWormhole false`.
 
-### Can I add my own bosses, worlds or loot?
+### Can I add my own bosses, worlds, wormholes or loot?
 
 Yes, all of these can be added using datapacks. You can learn more about those [here](datapacks/index.md).

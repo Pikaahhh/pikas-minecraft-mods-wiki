@@ -8,6 +8,7 @@
 | <span class="slot"><img src="../assets/icons/hyperspace_occa_berry.png" alt=""></span><br>Hyper Berries | Popping Floating Poké Balls | Has 4 times the flavour of a normal berry. Required for donuts above 2 stars. |
 | <span class="slot"><img src="../assets/items/cosmic_jar_0.png" alt=""></span><span class="slot"><img src="../assets/items/cosmic_jar_2.png" alt=""></span><span class="slot"><img src="../assets/items/cosmic_jar_4.png" alt=""></span><br>Empty Jar | Crafting | Collects Cosmic Energy as you use wormholes. Used to summon [Cosmog](wormholes/ultra-warp-ride.md#cosmic-jar) once full. |
 | <span class="slot"><img src="../assets/icons/luminescent_ice.png" alt=""></span><br>Luminescent Ice | Deep caves underneath Snowy Plains and Ice Spikes | A glowing decoration block from the Ultra Deep Sea. Requires Silk Touch. |
+| Ultra Barrier | Creative inventory | An invisible block for building your own [Ultra Beast worlds](datapacks/ultra-beast-worlds.md#ultra-barriers). |
 
 ## Recipes
 
@@ -65,6 +66,7 @@ H&W also makes use of a few items from other mods:
 - **Fossil Analyzer** (Cobblemon) - renamed to Item Analyser with H&W installed. Used as the bottom half of the
   [Wormhole Machine](wormholes/item-analyser.md).
 - **Data Monitor** (Cobblemon) - used as the top half of the Wormhole Machine.
+- **Cell Battery** (Cobblemon) - placed in the Data Monitor to summon [multiple Pokémon](wormholes/item-analyser.md#batteries) from one charge.
 - **Type gems** (Cobblemon) - used in the Wormhole Machine. The Psychic Gem and Dark Gem are used to craft Distortion Splicers too.
 - **Lodestones** (Minecraft) - rename one in an anvil to be able to [travel to it](wormholes/ultra-space.md#waystones-and-lodestones).
 - **Prison Bottle** (Mega Showdown) - obtained by beating [Hoopa Unbound](bosses/hoopa-unbound.md), or by crafting it if you have

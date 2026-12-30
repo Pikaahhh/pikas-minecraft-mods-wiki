@@ -98,7 +98,9 @@ after 1,000 light-years.
 Purple wormholes have their own odds. Half of them have no rings, a quarter have 1, and the rest have 2 or 3. They're guaranteed 1 ring
 after 7,500 light-years, with another for every 7,500 after that.
 
-You can change how common each colour and ring count is in the [settings](../settings.md#wormhole-rarity).
+You can change how common each colour and ring count is in the [settings](../settings.md#wormhole-rarity). Datapacks can also change the
+colours or [add their own wormholes](../datapacks/custom-wormholes.md), while a [resource pack](../resource-packs.md) can change how the ride
+looks.
 
 ## Cosmic Jar
 

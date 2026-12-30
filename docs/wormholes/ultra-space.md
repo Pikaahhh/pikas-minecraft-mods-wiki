@@ -118,7 +118,7 @@ These are the odds for Standard. If you haven't beaten Necrozma yet, it's guaran
 can learn more about its boss fight [here](../bosses/necrozma.md).
 
 These odds can be changed in the [settings](../settings.md#ultra-beast-worlds). You can also add your own worlds using a
-[datapack](../datapacks/ultra-beast-worlds.md).
+[datapack](../datapacks/ultra-beast-worlds.md), or [wormholes](../datapacks/custom-wormholes.md) that lead to other dimensions.
 
 !!! note "Note"
     Celesteela isn't in Cobblemon yet, so you'll need a mod that adds it, such as Complete Cobblemon Collection. Any Ultra Beast

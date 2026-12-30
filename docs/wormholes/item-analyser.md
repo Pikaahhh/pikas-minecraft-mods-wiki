@@ -65,8 +65,26 @@ breaking them with the `moveBreaksMonitor` [gamerule](../commands.md#gamerules).
 
 Right-click the Data Monitor's screen to open the wormhole. The machine stays charged until you use it.
 
-The machine overheats afterwards and can't be used again for 5 minutes. To see how long is left, insert your next items and right-click the
-screen.
+The machine overheats afterwards and can't be used again for 5 minutes, or 30 seconds if it used a [battery](#batteries). To see how long
+is left, insert your next items and right-click the screen.
+
+## Batteries
+
+Cobblemon's Cell Batteries allow you to summon multiple Pokémon without charging the machine each time.
+
+1. Right-click the Data Monitor with a Cell Battery to place it inside. It can hold up to 10.
+2. Use an Electric type move on the Data Monitor. This charges every battery inside.
+3. Use the machine as normal. Each Pokémon you summon uses up 1 battery.
+
+Batteries reduce the machine's cooldown from 5 minutes to 30 seconds. You'll still need to insert new items each time.
+
+You can add more batteries at any time, but they need to be charged with another Electric type move before they can be used.
+
+!!! warning "Warning"
+    Every battery used permanently adds 5% to the chance of that Data Monitor breaking when it's hit by a move, up to 90%. For example,
+    Thunder Shock has a 27% chance on a new Data Monitor, and a 77% chance after 10 batteries have been used.
+
+    Any batteries left inside are lost if the Data Monitor breaks or is mined. Placing it again resets its chance of breaking.
 
 ## What You Can Get
 

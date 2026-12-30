@@ -5,6 +5,9 @@
 Each trip takes you to an island floating in Hyperspace. It's a copy of the land surrounding the distortion you entered, so opening
 one next to your house could mean your house is there too.
 
+Chests and other blocks that store items aren't copied. You can choose which other blocks are left out using a
+[datapack](../datapacks/index.md#blocks-in-hyperspace).
+
 Blocks can't be broken or placed inside Hyperspace, even in Creative.
 
 ## Returning Home
@@ -12,7 +15,7 @@ Blocks can't be broken or placed inside Hyperspace, even in Creative.
 When you're finished with that Hyperspace, you simply need to return to the distortion and walk through it. If you've only just
 arrived, you'll need to step away from it first.
 
-You'll also return home if you run out of time or use `/stuck`. Your remaining time is shown above your hotbar.
+You'll also return home if you run out of time, use `/stuck` or log out. Your remaining time is shown above your hotbar.
 
 ### Dying In Hyperspace
 

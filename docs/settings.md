@@ -150,7 +150,8 @@ when your game or server starts, so you'll need to restart it after making chang
 Multipliers and weights can be anything from 0 to 1,000. Star weights have to be whole numbers.
 
 !!! warning "Warning"
-    If there's a mistake in this file, every setting in it goes back to its default. Make a copy of it before making changes.
+    If there's a mistake in this file, every setting uses its default until it's fixed. Your file isn't changed unless you save from the
+    settings screen, so fix the mistake and restart.
 
 ## Other Config Files
 

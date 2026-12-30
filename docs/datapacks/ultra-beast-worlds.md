@@ -35,6 +35,7 @@ Stand in each spot and run its command:
 |---|---|
 | `/ultraworld setArrival` | Where players land, facing the way you're facing. |
 | `/ultraworld setUltraBeast` | Where the Ultra Beast stands. |
+| `/ultraworld setUltraBeastFacing` | The way the Ultra Beast faces, using the way you're facing. It faces whoever arrives if you don't set this. |
 | `/ultraworld setWormhole` | Where the wormhole home opens. |
 
 ![Looking down a path at Stakataka](../assets/img/ultra-world-arrival.jpg)
@@ -43,16 +44,21 @@ Stand in each spot and run its command:
 
 ### 4. Add Walls
 
-Walls prevent players from leaving the area. You can learn more about them [here](#walls).
+Walls prevent players from leaving the area. You can place them as blocks using [Ultra Barriers](#ultra-barriers), or with
+[commands](#walls).
 
-### 5. Save Your Build
+### 5. Change The Rules
+
+You can also set the time, as well as turn on weather and natural spawns. You can learn more about these [here](#spawns-weather-and-time).
+
+### 6. Save Your Build
 
 Run `/ultraworld saveBuild <from> <to>`, using 2 opposite corners that surround your entire build. Look at a block and press Tab to fill
 in its coordinates.
 
 Builds can have up to a million blocks, not including air. Item frames, armour stands and most other entities are saved as well, but Pokémon aren't.
 
-### 6. Test It
+### 7. Test It
 
 Run `/wormhole create <name>` and enter the wormhole. It can now also be found through white wormholes if an Ultra Beast lives there.
 
@@ -85,14 +91,45 @@ bugworld/
         └── hyperspace_wormholes/ultra_beasts/stakataka.json      Moves Stakataka in
 ```
 
+## Spawns, Weather And Time
+
+Run these inside your world to change them:
+
+| Command | What it does | Default |
+|---|---|---|
+| <code>/ultraworld setSpawning &lt;true&#124;false&gt;</code> | Sets whether Pokémon and mobs naturally spawn. The Ultra Beast and any bosses still appear when this is off. | Off |
+| <code>/ultraworld setWeather &lt;true&#124;false&gt;</code> | Sets whether it can rain or thunder. | Off |
+| `/ultraworld setTime <time>` | Sets a fixed time. This can be `day`, `noon`, `night`, `midnight` or a number from 0 to 23999. | Time passes normally |
+
+Use `/ultraworld setTime normal` to let time pass again.
+
+!!! note "Note"
+    These also apply to worlds made before H&W 2.6.0. If you want natural spawns or weather in one of those, turn them on using the commands
+    above.
+
+## Ultra Barriers
+
+Ultra Barriers are invisible blocks that stop players, anything they're riding and mobs. They work the same as Minecraft's Barriers, other
+than:
+
+- Players in Creative Mode can walk through them.
+- Placing one on grass, flowers or anything else you can walk through puts it above the plant instead of replacing it. The plant's space is
+  blocked as well.
+
+They're found in H&W's tab in the Creative inventory, and can only be seen while you're holding one in Creative Mode. Run `saveBuild` after
+placing them, as they're part of your build.
+
 ## Walls
+
+!!! warning "Warning"
+    Players in Creative Mode aren't affected by the invisible walls inside your custom Ultra Worlds, so you can keep building.
 
 ![The example world with its walls showing as rows of white dots](../assets/img/ultra-world-walls.jpg)
 
 *The walls around the example world, shown with `/ultraworld showWalls`.*
 
-Walls are flat and invisible, and are placed using coordinates. `/ultraworld addWall <from> <to>` creates one between two opposite
-corners:
+Walls can also be added without placing any blocks. They're flat and invisible, and are placed using coordinates.
+`/ultraworld addWall <from> <to>` creates one between two opposite corners:
 
 | Type | Example |
 |---|---|
@@ -104,7 +141,7 @@ You can use as many walls as you need. Walls that share a corner won't leave a g
 
 - `/ultraworld showWalls` shows every wall within 32 blocks for 10 seconds, up to 10 blocks above and below you. It works in the mod's own worlds too.
 - `/ultraworld removeWall` removes the closest one.
-- They stop players and the Pokémon they're riding. Players in Creative can pass through them, so you can keep building.
+- They stop players and the Pokémon they're riding, but not mobs.
 - If your walls fully surround an area, players who get past them are returned to it. If they don't, Ender Pearls and Chorus Fruit can't
   be used there.
 - Players who fall out of the world are returned to where they arrived, with or without walls.
@@ -161,7 +198,11 @@ It needs the same namespace and name as its dimension, so `data/bugworld/dimensi
   "arrival": [0.5, 65, 0.5],
   "facing": 0,
   "ultra_beast": [0.5, 65, 30.5],
+  "ultra_beast_facing": 180,
   "wormhole": [0.5, 65, -11.5],
+  "spawning": false,
+  "weather": false,
+  "time": 6000,
   "bosses": [{"boss": "mypack:mewtwo", "position": [12.5, 65, 20.5], "facing": 180}],
   "walls": [
     {"from": [-20, 60, -20], "to": [20, 90, -20]},
@@ -178,8 +219,12 @@ It needs the same namespace and name as its dimension, so `data/bugworld/dimensi
 | `arrival` | Where players arrive. This is the only required field. |
 | `facing` | The way they face, like the first number of Facing on the F3 screen. If you leave it out, it's 0 (south). |
 | `ultra_beast` | Where the Ultra Beast stands. If you leave it out, it's a few blocks in front of where you land. |
+| `ultra_beast_facing` | The way it faces, written the same as `facing`. If you leave it out, it faces whoever arrives. |
 | `wormhole` | The ground under the wormhole home. If you leave it out, it's 12 blocks behind where you land. |
 | `wormhole_facing` | The way it faces. If you leave it out, it faces where you land. |
+| `spawning` | `true` lets Pokémon and mobs naturally spawn. If you leave it out, it's `false`. |
+| `weather` | `true` lets it rain and thunder. If you leave it out, it's `false`. |
+| `time` | A fixed time from 0 to 23999. 6000 is noon and 18000 is midnight. If you leave it out, time passes normally. |
 | `bosses` | The bosses, each with `boss` (its id), `position` and `facing`. Only `facing` can be left out. If you leave out `bosses`, there are none. |
 | `walls` | The flat walls, each between two corners. If you leave it out, there are none. |
 | `build` | A structure file to put in the world, and its lowest corner. It's placed once, and its blocks are placed again if the file changes. |
@@ -209,7 +254,7 @@ The mod's own worlds use the same files, so you can use them as a reference. The
 under `data/hyperspace_wormholes/hyperspace_wormholes/ultra_worlds/`. `ultra_wilds_crag.json` is one of the smaller ones.
 
 You can change one by putting a file with the same name in your datapack under the `hyperspace_wormholes` namespace. This
-only moves the spots and walls, not the blocks. They don't use `build` or `bosses`.
+only moves the spots and walls, not the blocks. They don't use `build`, `bosses`, `spawning`, `weather`, `time` or `ultra_beast_facing`.
 
 !!! warning "Warning"
     Your file replaces the whole thing, so copy the mod's file and edit that. If you leave out `walls`, players will be able to walk out of the
@@ -266,5 +311,7 @@ doesn't have one.
 | That's more than a million blocks... | Your build is too big. Save a smaller part of it. |
 | That's too big to save. | Your corners are too far apart. Bring them in closer to your build. |
 | The Ultra Beast isn't there | Check that its file has the right [`home`](ultra-beasts.md#homes), and use `/wormhole create` to get there. `/ultraworld visit` doesn't bring one with you. |
+| Players can walk through a wall | Check that they aren't in Creative Mode. If both corners are at the same height, it's a floor and not a wall. |
+| Pokémon or mobs aren't spawning | Run `/ultraworld setSpawning true` in that world. |
 | The build isn't there for someone else | Run `saveBuild` again, and make sure they restarted their world after adding it. |
 | `Skipping Ultra Beast world file` in your log | There's a mistake in the file. It'll tell you what's wrong at the end of the line. |

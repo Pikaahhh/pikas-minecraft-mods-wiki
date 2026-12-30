@@ -41,7 +41,7 @@ Only one of `type`, `legendary` and `megaPokemon` can be used at a time.
 
 | Command | What it does |
 |---|---|
-| `/wormhole create [destination]` | Opens a wormhole 12 blocks in front of you that anyone can enter. It closes once someone does, unless you're in Ultra Space. Starts an Ultra Warp Ride if you leave out the destination, and gives you a Pokémon to ride if you don't have one. |
+| `/wormhole create [destination]` | Opens a wormhole 12 blocks in front of you that anyone can enter. It closes once someone does, unless you're in Ultra Space, and disappears if the world or server restarts. Starts an Ultra Warp Ride if you leave out the destination, and gives you a Pokémon to ride if you don't have one. |
 | `/wormhole clearCooldown` | Resets your wormhole cooldown. |
 | `/wormhole pity` | Shows how many white wormholes you've travelled through without finding Necrozma. |
 | `/wormhole pity set <amount>` | Sets that number, up to the amount in your [settings](settings.md#bosses) (12 by default). |
@@ -54,6 +54,7 @@ These can be used as the destination:
   `ultra_ruin` and `ultra_forest`.
 - **Ultra Space Wilds:** `cliff`, `crag`, `cave` and `water`.
 - **Your own worlds**, using their name.
+- **Worlds that [custom wormholes](datapacks/custom-wormholes.md) lead to**, using the dimension's name without its namespace.
 
 Options can be added to the end of a destination in square brackets:
 
@@ -105,10 +106,16 @@ the world you're in.
 | `/ultraworld visit <world>` | Takes you to that world. |
 | `/ultraworld setArrival` | Sets where players arrive to your current position and direction. |
 | `/ultraworld setUltraBeast` | Sets where the Ultra Beast appears to your current position. |
+| `/ultraworld setUltraBeastFacing` | Sets the direction the Ultra Beast faces to the direction you're facing. |
+| `/ultraworld setUltraBeastFacing normal` | Makes the Ultra Beast face whoever arrives again. |
 | `/ultraworld setWormhole` | Sets where the wormhole home appears to your current position. |
+| <code>/ultraworld setSpawning &lt;true&#124;false&gt;</code> | Sets whether Pokémon and mobs naturally spawn. Off by default. |
+| <code>/ultraworld setWeather &lt;true&#124;false&gt;</code> | Sets whether it can rain or thunder. Off by default. |
+| `/ultraworld setTime <time>` | Sets a fixed time. This can be `day`, `noon`, `night`, `midnight` or a number from 0 to 23999. |
+| `/ultraworld setTime normal` | Lets time pass normally again. |
 | `/ultraworld addBoss <boss>` | Adds a boss at your current position and direction. |
 | `/ultraworld removeBoss` | Removes the closest boss from the world. |
-| `/ultraworld addWall <from> <to>` | Adds a flat, invisible wall between two corners. |
+| `/ultraworld addWall <from> <to>` | Adds a flat, invisible wall between two corners. [Ultra Barriers](datapacks/ultra-beast-worlds.md#ultra-barriers) can be used instead. |
 | `/ultraworld removeWall` | Removes the closest wall. |
 | `/ultraworld showWalls` | Shows the walls near you for 10 seconds. |
 | `/ultraworld saveBuild <from> <to>` | Saves everything between two corners to the datapack. |

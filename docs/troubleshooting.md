@@ -29,7 +29,7 @@ Make sure that:
 
 - Make sure both items are inserted and the screen is lit up. It's charged using an
   [Electric type move](wormholes/item-analyser.md#2-charge-it-up).
-- Wait 5 minutes for it to cool down if you've used it recently.
+- Wait 5 minutes for it to cool down if you've used it recently, or 30 seconds if it used a [battery](wormholes/item-analyser.md#batteries).
 - Make sure there's open space behind it. The machine won't start if there isn't enough room for the Pokémon to land.
 
 ### Hoopa or Necrozma is missing its model

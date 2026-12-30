@@ -17,8 +17,12 @@ worlds. They work in your own worlds and on servers.
 | Make my own boss | [Boss Fights](boss-fights.md#making-your-first-boss) |
 | Add, change or remove an Ultra Beast | [Ultra Beasts](ultra-beasts.md) |
 | Make my own world for an Ultra Beast | [Ultra Beast Worlds](ultra-beast-worlds.md) |
+| Change the colour of a wormhole | [Custom Wormholes](custom-wormholes.md#changing-a-colour) |
+| Add a wormhole and choose where it leads | [Custom Wormholes](custom-wormholes.md#adding-a-wormhole) |
+| Choose which blocks aren't copied into Hyperspace | [Blocks In Hyperspace](#blocks-in-hyperspace) |
 
-Odds can be changed in the [settings](../settings.md) without needing a datapack.
+Odds can be changed in the [settings](../settings.md) without needing a datapack. To change how the Ultra Warp Ride looks, use a
+[resource pack](../resource-packs.md) instead.
 
 ## Making A Datapack
 
@@ -79,6 +83,8 @@ The first folder inside `data` is called a namespace.
 | [Bosses](boss-fights.md) | `data/<namespace>/bosses/<name>.json` | Replaces it |
 | [Ultra Beasts](ultra-beasts.md) | `data/<namespace>/hyperspace_wormholes/ultra_beasts/<name>.json` | Replaces it |
 | [Ultra Beast worlds](ultra-beast-worlds.md) | `data/<namespace>/hyperspace_wormholes/ultra_worlds/<name>.json` | Replaces it |
+| [Wormholes](custom-wormholes.md) | `data/<namespace>/hyperspace_wormholes/wormholes/<name>.json` | Changes its colour |
+| [Blocks not copied into Hyperspace](#blocks-in-hyperspace) | `data/hyperspace_wormholes/tags/block/not_copied.json` | Adds to it |
 | [Miniboss battle spots](ultra-beast-worlds.md#progression-battles) | `data/<namespace>/miniboss_stages/<name>.json` | Replaces it |
 
 ### Starting From The Mod's Files
@@ -98,10 +104,38 @@ It's easier to start with one of the mod's files than to write your own from scr
 2. Run `/reload`.
 3. Run `/datapack list` and make sure yours is there.
 
-New Ultra Beast worlds require a restart instead of `/reload`.
+New Ultra Beast worlds and other dimensions require a restart instead of `/reload`.
 
 !!! note "Note"
     Datapacks only need to be installed on the server. Players don't need to download anything to join.
+
+## Blocks In Hyperspace
+
+Hyperspace is a copy of the land surrounding the distortion. You can choose which blocks are left out of it, such as valuable blocks or ones
+from other mods:
+
+`data/hyperspace_wormholes/tags/block/not_copied.json`
+
+```json
+{
+  "replace": false,
+  "values": [
+    "minecraft:diamond_block",
+    "minecraft:netherite_block",
+    "#minecraft:candles",
+    {"id": "othermod:machine", "required": false}
+  ]
+}
+```
+
+- `replace` set to `false` adds your blocks to the mod's list, while `true` replaces it.
+- Block tags can be used by putting `#` in front of them.
+- Set `required` to `false` for blocks from other mods. Otherwise, the whole list won't load if that mod isn't installed.
+
+By default, this has portals, fire, Respawn Anchors, Healing Machines and PCs. Chests and any other blocks that store something or open a menu are
+never copied, so they don't need to be added.
+
+Run `/reload` to apply your changes. This only affects new trips.
 
 ## If It Isn't Working
 

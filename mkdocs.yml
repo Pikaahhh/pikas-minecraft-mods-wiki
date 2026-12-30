@@ -48,11 +48,13 @@ extra:
     datapacks/boss-fights.md: icons/netherite_sword.png
     datapacks/ultra-beasts.md: icons/dragon_breath.png
     datapacks/ultra-beast-worlds.md: icons/filled_map.png
+    datapacks/custom-wormholes.md: icons/ender_pearl.png
     items.md: icons/bundle.png
     rewards.md: icons/emerald.png
     advancements.md: icons/experience_bottle.png
     controls.md: icons/lever.png
     settings.md: icons/redstone.png
+    resource-packs.md: icons/item_frame.png
     commands.md: icons/command_block_minecart.png
     requirements.md: icons/iron_pickaxe.png
     raid-den-plus/index.md: rdp-logo.png
@@ -127,11 +129,13 @@ extra:
     datapacks/boss-fights.md: boss 45%
     datapacks/ultra-beasts.md: ruin 60%
     datapacks/ultra-beast-worlds.md: arena 45%
+    datapacks/custom-wormholes.md: wormholes 45%
     items.md: deep_sea 50%
     rewards.md: desert 55%
     advancements.md: crater 55%
     controls.md: quick-battle 55%
     settings.md: water 60%
+    resource-packs.md: hero 60%
     commands.md: forest 60%
     requirements.md: plant 85%
 
@@ -189,12 +193,14 @@ nav:
           - Boss Fights: datapacks/boss-fights.md
           - Ultra Beasts: datapacks/ultra-beasts.md
           - Ultra Beast Worlds: datapacks/ultra-beast-worlds.md
+          - Custom Wormholes: datapacks/custom-wormholes.md
       - Reference:
           - Items And Blocks: items.md
           - Rewards: rewards.md
           - Advancements: advancements.md
           - Controls: controls.md
           - Settings: settings.md
+          - Resource Packs: resource-packs.md
           - Commands: commands.md
           - Requirements: requirements.md
       - FAQ & Troubleshooting:

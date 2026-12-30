@@ -13,8 +13,8 @@ They'll be around 64 to 160 blocks away from you, with new ones appearing as you
 and can only be opened once.
 
 !!! tip "Tip"
-    These are a lot easier to find with Xaero's Minimap & World Map or JourneyMap installed, as distortions show up on your
-    [maps](#maps).
+    These are a lot easier to find with Xaero's Minimap & World Map, JourneyMap or Diorama installed, as distortions show up on
+    your [maps](#maps).
 
 ??? note "What counts as a wall?"
     A distortion needs a solid wall that's at least 3x3 blocks (leaves don't count), with a clear 3x3 space in front of it on
@@ -102,8 +102,8 @@ Donuts can be fed to Hoopa to open distortions with different effects and an inc
 [Hoopa Unbound](../bosses/hoopa-unbound.md). It needs to be in its regular form, as Hoopa Unbound can't be fed.
 
 1. Cook a [donut](donuts.md).
-2. Send out your Hoopa near a distortion and right-click it with the donut. If Hoopa is still in your party, you can right-click
-   while holding the donut and it'll be sent out for you.
+2. Send out your Hoopa near a distortion and right-click it with the donut. If Hoopa is still in your party or PC, you can
+   right-click while holding the donut and it'll be sent out for you. It returns to your party or PC afterwards.
 3. Hoopa eats the donut, then opens the distortion by throwing its ring at it.
 4. Walk into the portal.
 
@@ -188,7 +188,7 @@ Hyperspace. The timer starts once the first player enters.
 | Message | What's wrong |
 |---|---|
 | There isn't a Spatial Distortion nearby... | You're too far away. You need to be within 8 blocks of it, and within 6 blocks up or down. |
-| You need a Hoopa with you to feed it a donut here | Hoopa needs to be in your party. |
+| You need a Hoopa in your party or PC to feed it a donut here. | You don't have a Hoopa in its regular form. One that's in a pasture can't be used either. |
 | The distortion needs solid ground to open on! | There's nothing solid underneath the portal. |
 | Something is in the way of the distortion! | There are blocks where the portal needs to open. |
 | Hyperspace is full right now, try again soon! | All 64 islands on the server are being used. |
@@ -197,5 +197,5 @@ Your donut isn't used up if any of these messages appear.
 
 ## Maps
 
-Distortions show up on your maps if you have Xaero's Minimap, Xaero's World Map or JourneyMap installed. Hovering over one on the
+Distortions show up on your maps if you have Xaero's Minimap, Xaero's World Map, JourneyMap or Diorama installed. Hovering over one on the
 world map shows its stars, types and the Pokémon inside. Pokémon you haven't seen yet appear as a silhouette.

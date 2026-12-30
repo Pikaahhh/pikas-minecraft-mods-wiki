@@ -40,7 +40,7 @@ These are all optional, but H&W has extra support for them:
 
 | Mod | What it does |
 |---|---|
-| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) & [World Map](https://modrinth.com/mod/xaeros-world-map), or [JourneyMap](https://modrinth.com/mod/journeymap) | Spatial Distortions show up on your maps |
+| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) & [World Map](https://modrinth.com/mod/xaeros-world-map), [JourneyMap](https://modrinth.com/mod/journeymap) or [Diorama](https://modrinth.com/mod/diorama-map) | Spatial Distortions show up on your maps |
 | [Waystones](https://modrinth.com/mod/waystones) | Travel to your activated waystones via the Ultra Warp Ride |
 | [Cobblemon PokeNav](https://modrinth.com/mod/cobblemon-pokenav) | Shows available Pokémon while you're inside Hyperspace |
 | [CobbleDollars](https://modrinth.com/mod/cobbledollars) | Floating Poké Balls grant money when popped |

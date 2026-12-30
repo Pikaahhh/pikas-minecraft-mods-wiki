@@ -5,8 +5,8 @@ duration.
 
 ![Hoopa about to eat a donut](../assets/img/hoopa-donut.jpg)
 
-You'll need a Hoopa to use these, which is obtained by beating [Hoopa Unbound](../bosses/hoopa-unbound.md). Your friend's Hoopa works
-too if it's sent out.
+You'll need a Hoopa to use these, which is obtained by beating [Hoopa Unbound](../bosses/hoopa-unbound.md). It can be in your
+party or PC. Your friend's Hoopa works too if it's sent out.
 
 ## Cooking A Donut
 
