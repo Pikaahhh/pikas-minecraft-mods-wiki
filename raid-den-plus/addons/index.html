@@ -2561,6 +2561,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../resource-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resource Packs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../requirements/" class="md-nav__link">
         
   
@@ -2890,7 +2918,7 @@ effects and animations to Raid Den Plus. You don't need to write any code for th
 <div class="highlight"><pre><span></span><code><span class="k">[[dependencies.my_raid_addon]]</span>
 <span class="n">modId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"raid_den_plus"</span>
 <span class="n">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"required"</span>
-<span class="n">versionRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"[0.4.0,)"</span>
+<span class="n">versionRange</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"[0.5.0,)"</span>
 <span class="n">ordering</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"NONE"</span>
 <span class="n">side</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"BOTH"</span>
 </code></pre></div>
@@ -2898,7 +2926,8 @@ effects and animations to Raid Den Plus. You don't need to write any code for th
 </div>
 </div>
 <p>Your files go in the same folders that Raid Den Plus uses. Open its <code>.jar</code> file with something like 7-Zip to see how each one is written.</p>
-<p>Your entries are added to the ones from the mod. If you use a name that already exists, the mod's version is used instead of yours.</p>
+<p>Your entries are added to the ones from the mod. If you use a name that already exists, the mod's version is used instead of yours. If one
+of your entries has a mistake in it, your log shows which one and the rest still work.</p>
 <p>Unlike a datapack, everyone needs to have your addon installed.</p>
 <h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
 <p>This addon lets Malignant Chain be used in <a href="../mega-raids/">Rogue Mega Raids</a>, and adds a Mega Gengar that uses it. It only has 4 files:</p>
@@ -3133,6 +3162,14 @@ effects and animations to Raid Den Plus. You don't need to write any code for th
 <td><code>data/raid_den_plus/za/bosses.json</code></td>
 </tr>
 <tr>
+<td>What each ability does</td>
+<td><code>data/raid_den_plus/za/abilities.json</code></td>
+</tr>
+<tr>
+<td>What each held item does</td>
+<td><code>data/raid_den_plus/za/items.json</code></td>
+</tr>
+<tr>
 <td>Which moves have their own sounds</td>
 <td><code>data/raid_den_plus/za/move_sounds.json</code></td>
 </tr>
@@ -3199,7 +3236,7 @@ effects and animations to Raid Den Plus. You don't need to write any code for th
 </table>
 <p>Animations are named after the Pokémon and its form, such as <code>gengar_mega_physical</code>. An attack can be <code>physical</code>, <code>special</code>, <code>rush</code> or <code>beam</code>, and
 <code>recoil</code> is used for getting hit.</p>
-<p>The <a href="../move-animations/#signature-moves">signature move animations</a> use a format made for the mod, so you can't add those with one of these files.</p>
+<p>The <a href="../move-animations/#signature-moves">signature move animations</a> need more than an animation file, so you can't add those with one of these.</p>
 
                 
               </article>

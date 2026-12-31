@@ -2214,6 +2214,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#its-shiny-odds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its Shiny Odds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#requiring-another-mod" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2577,6 +2588,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../resource-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resource Packs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../requirements/" class="md-nav__link">
         
   
@@ -2825,6 +2864,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#its-shiny-odds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Its Shiny Odds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#requiring-another-mod" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2945,6 +2995,7 @@ you can leave it out. <code>TIER_SIX</code> and <code>TIER_SEVEN</code> also req
 likely than the mod's own bosses, so make sure to include it. Existing dens keep their current boss until they reset.</p>
 <p>If you change your file later, break any dens that have your boss before running <code>/reload</code>. Otherwise, they'll keep using the old version until you
 restart.</p>
+<p>You can also make the den always stay the same type of raid with <a href="../datapacks/#placing-a-den"><code>KEEP_RAID_TYPE</code></a>.</p>
 <h2 id="choosing-a-mega-evolution">Choosing A Mega Evolution<a class="headerlink" href="#choosing-a-mega-evolution" title="Permanent link">&para;</a></h2>
 <p><code>custom_properties</code> is only required for Pokémon with multiple Mega Evolutions. These can be used for the <code>value</code>:</p>
 <table>
@@ -3059,6 +3110,10 @@ to keep it.</p>
 </tbody>
 </table>
 <p>For example, <code>"health_multi": 40</code> doubles the health of a 5 star boss. It has to be a whole number.</p>
+<h2 id="its-shiny-odds">Its Shiny Odds<a class="headerlink" href="#its-shiny-odds" title="Permanent link">&para;</a></h2>
+<p><code>shiny_rate</code> changes how likely it is to be Shiny. This makes it a 1 in 512 chance:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"shiny_rate"</span><span class="p">:</span><span class="w"> </span><span class="mi">512</span>
+</code></pre></div>
 <h2 id="requiring-another-mod">Requiring Another Mod<a class="headerlink" href="#requiring-another-mod" title="Permanent link">&para;</a></h2>
 <p>If your boss's Mega Evolution comes from another mod, add <code>needs_mega</code> so it only appears when that mod is installed. Otherwise, it'll show up in its
 normal form:</p>
@@ -3181,6 +3236,9 @@ its name:</p>
 </code></pre></div>
 <p>That one would go in <code>data/mypack/loot_table/raid/charizard.json</code>. Setting <code>replace</code> to <code>true</code> gives the
 rewards from your loot table instead of the normal ones, but players still receive the Mega Stone.</p>
+<p><code>gives_mega_stone</code> decides if this boss gives its Mega Stone. It's used instead of the <code>raidsGiveMegaStones</code> <a href="../settings/#gamerules">gamerule</a>:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"gives_mega_stone"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span>
+</code></pre></div>
 
                 
               </article>

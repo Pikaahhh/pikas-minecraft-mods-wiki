@@ -16,7 +16,7 @@
         <link rel="prev" href="../controls/">
       
       
-        <link rel="next" href="../requirements/">
+        <link rel="next" href="../resource-packs/">
       
       
         
@@ -2443,6 +2443,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Gamerules">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stars-for-other-megas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stars For Other Megas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2453,6 +2470,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Config File">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#red-distortions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Red Distortions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2471,6 +2505,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resource-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resource Packs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2673,6 +2735,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Gamerules">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stars-for-other-megas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stars For Other Megas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2683,6 +2762,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Config File">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#red-distortions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Red Distortions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2737,12 +2833,64 @@
 <td>Allows 7 star Raid Dens to appear, which have Legendary and Mythical Pokémon</td>
 </tr>
 <tr>
-<td><code>preserveStandardRaids</code></td>
+<td><code>originalRaidSplitPercentage</code></td>
+<td><code>0</code></td>
+<td>The percentage of Raid Dens appearing in your world that are regular Cobblemon Raid Dens, from 0 to 100. At 100, this mod's raids can only be placed with commands. Each den changes the next time it resets, and regular dens don't show up on your maps</td>
+</tr>
+<tr>
+<td><code>raidsGiveMegaStones</code></td>
+<td><code>true</code></td>
+<td>Allows <a href="../mega-raids/">Rogue Mega Raids</a> to give a Mega Stone. A boss can have its <a href="../custom-mega-boss/#its-own-rewards">own setting</a> for this</td>
+</tr>
+<tr>
+<td><code>useUnsetMegas</code></td>
 <td><code>false</code></td>
-<td>Keeps half of the Raid Dens that appear in your world as regular Cobblemon Raid Dens. Each den changes the next time it resets, and these don't show up on your maps</td>
+<td>Allows Mega Evolutions without their own boss file to appear in <a href="../mega-raids/">Rogue Mega Raids</a>, such as ones added by other mods. Their <a href="#stars-for-other-megas">star level</a> depends on their base stat total</td>
 </tr>
 </tbody>
 </table>
+<p><code>originalRaidSplitPercentage</code> replaces <code>preserveStandardRaids</code>. Worlds that had it turned on are set to 50.</p>
+<h3 id="stars-for-other-megas">Stars For Other Megas<a class="headerlink" href="#stars-for-other-megas" title="Permanent link">&para;</a></h3>
+<p>These are the star levels <code>useUnsetMegas</code> gives each Mega Evolution:</p>
+<table>
+<thead>
+<tr>
+<th>Base stat total</th>
+<th>Stars</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Under 530</td>
+<td>1 to 3</td>
+</tr>
+<tr>
+<td>530 to 567</td>
+<td>3 and 4</td>
+</tr>
+<tr>
+<td>568 to 580</td>
+<td>3 to 5</td>
+</tr>
+<tr>
+<td>581 to 599</td>
+<td>4 and 5</td>
+</tr>
+<tr>
+<td>600 to 630</td>
+<td>4 to 6</td>
+</tr>
+<tr>
+<td>Over 630</td>
+<td>5 and 6</td>
+</tr>
+<tr>
+<td>Legendary and Mythical Pokémon, and Ultra Beasts</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<p>6 and 7 star raids still require the <code>sixStarRaids</code> and <code>sevenStarRaids</code> gamerules.</p>
 <h2 id="config-file">Config File<a class="headerlink" href="#config-file" title="Permanent link">&para;</a></h2>
 <p>These can be found in <code>config/raid_den_plus.json</code>.</p>
 <table>
@@ -2780,6 +2928,16 @@
 <td><code>disable</code> uses regular Cobblemon battles in <a href="../mega-raids/">Rogue Mega Raids</a> instead of real time ones. The host's setting is used for the raid, and it doesn't require a restart.</td>
 </tr>
 <tr>
+<td><code>useRedDistortions</code></td>
+<td><code>false</code></td>
+<td>Shows Rogue Mega Raid Dens as <a href="#red-distortions">red distortions</a> on nearby walls instead of crystals. This is set by the server, and doesn't require a restart.</td>
+</tr>
+<tr>
+<td><code>zaBattleLogInMaxAndTeraRaids</code></td>
+<td><code>false</code></td>
+<td>Uses the small battle log from Rogue Mega Raids in Max and Tera Raids. This is set by each player, and doesn't require a restart.</td>
+</tr>
+<tr>
 <td><code>followRctLevelCap</code></td>
 <td><code>true</code></td>
 <td>Pokémon above your <a href="https://modrinth.com/mod/rctmod">Radical Cobblemon Trainers</a> level cap can't be used in raids. This only shows up if you have that mod installed. This is set by the server, and doesn't require a restart.</td>
@@ -2787,6 +2945,14 @@
 </tbody>
 </table>
 <p>Servers can set <code>zaBattleInMegaRaid</code> to <code>force_enable</code> or <code>force_disable</code> to choose for every player.</p>
+<h3 id="red-distortions">Red Distortions<a class="headerlink" href="#red-distortions" title="Permanent link">&para;</a></h3>
+<p>With <code>useRedDistortions</code> turned on, Rogue Mega Raid Dens move onto the nearest wall and appear as a red distortion. Right-clicking one opens the same
+lobby as usual, and there are still the same amount of these dens.</p>
+<p>The wall needs to be solid, at least 3 by 3 blocks and within 24 blocks of the den. Walls built by players work too. If there isn't one nearby, the den
+stays as a crystal.</p>
+<p>Breaking any of the 9 blocks behind a distortion closes it. If a raid has already started, it closes once the raid is over.</p>
+<p>Dens return to where they were as a crystal if they reset into a different type of raid, or if you turn this setting off. Ones that a player has already
+beaten don't move until they reset.</p>
 <h2 id="cobblemon-raid-dens-settings">Cobblemon Raid Dens' Settings<a class="headerlink" href="#cobblemon-raid-dens-settings" title="Permanent link">&para;</a></h2>
 <p>These can still be changed in <code>config/cobblemonraiddens/</code>:</p>
 <ul>
@@ -2795,7 +2961,7 @@
 <li>How likely each star level is</li>
 <li>Which moves are banned, other than in real time Rogue Mega Raids</li>
 </ul>
-<p>The lives setting only affects regular dens kept by <code>preserveStandardRaids</code>, as each type of raid has its own rules for getting knocked out.</p>
+<p>The lives setting only affects regular dens, as each type of raid has its own rules for getting knocked out.</p>
 
                 
               </article>

@@ -2494,6 +2494,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../resource-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resource Packs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../requirements/" class="md-nav__link">
         
   
@@ -2737,21 +2765,43 @@
   
   
   <h1 id="raid-rewards"><span class="page-icon"><img src="../../assets/icons/gold_ingot.png" alt=""></span>Raid Rewards<a class="headerlink" href="#raid-rewards" title="Permanent link">&para;</a></h1>
-<p>The rewards for 1 to 6 star raids are all in one file:</p>
-<div class="highlight"><pre><span></span><code>data/raid_den_plus/sv_raid/rewards.json
-</code></pre></div>
-<p>Your file replaces the mod's, so start with a copy of it. You can find it by opening Raid Den Plus's <code>.jar</code> file with something like 7-Zip, in
+<p>The rewards for 1 to 6 star raids are in these files:</p>
+<table>
+<thead>
+<tr>
+<th>Raid</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tera and Max Raids</td>
+<td><code>data/raid_den_plus/sv_raid/rewards.json</code></td>
+</tr>
+<tr>
+<td>Rogue Mega Raids</td>
+<td><code>data/raid_den_plus/sv_raid/mega_rewards.json</code></td>
+</tr>
+</tbody>
+</table>
+<p>Your file replaces the mod's, so start with a copy of it. You can find both by opening Raid Den Plus's <code>.jar</code> file with something like 7-Zip, in
 the same folder as above.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Rogue Mega Raids used to share <code>rewards.json</code> before 0.5.0. If you have a datapack that changes it, you'll need to add <code>mega_rewards.json</code> to change
+their rewards as well.</p>
+</div>
 <p>To change the rewards of a single boss, give it <a href="../custom-tera-boss/#its-own-rewards">its own rewards</a> instead.</p>
 <p>The mod's 7 star bosses use Minecraft loot tables. To change those, replace <code>tera.json</code>, <code>max.json</code> or <code>mega.json</code> in
 <code>data/raid_den_plus/loot_table/raid/legendary/</code>.</p>
 <h2 id="file-layout">File Layout<a class="headerlink" href="#file-layout" title="Permanent link">&para;</a></h2>
 <ul>
-<li><code>stars</code> has the rewards for Tera Raids and Rogue Mega Raids, from <code>"1"</code> to <code>"7"</code>. <code>"7"</code> is only used by custom bosses that don't have their own
-  rewards.</li>
-<li><code>max</code> has its own <code>stars</code> and <code>more_draws</code> in it, which are for Max Raids. It goes from <code>"1"</code> to <code>"6"</code>, with anything higher using <code>"6"</code>.</li>
+<li><code>stars</code> has the rewards for each star level, from <code>"1"</code> to <code>"7"</code>. In <code>rewards.json</code>, these are only for Tera Raids. <code>"7"</code> is only used by custom
+  bosses that don't have their own rewards.</li>
+<li><code>max</code> is only in <code>rewards.json</code>. It has its own <code>stars</code> and <code>more_draws</code> in it, which are for Max Raids. It goes from <code>"1"</code> to <code>"6"</code>, with anything higher using <code>"6"</code>.</li>
 <li><code>stats</code> is what the <a href="#items-that-depend-on-the-boss">special items</a> use. This doesn't need to be changed.</li>
 </ul>
+<p>The boss's Mega Stone isn't in <code>mega_rewards.json</code>, as it's given in addition to these. It can be turned off with a <a href="../settings/#gamerules">gamerule</a>.</p>
 <p>Here's an example for 2 stars:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">"2"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="nt">"always"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
@@ -2875,8 +2925,9 @@ well, otherwise none of the file loads.</p>
 </tbody>
 </table>
 <h2 id="testing-it">Testing It<a class="headerlink" href="#testing-it" title="Permanent link">&para;</a></h2>
-<p>Run <code>/reload</code>, then beat a raid with that star level. If there's a mistake in your file, your log shows <code>Couldn't read sv_raid/rewards.json</code> and
-raids continue to use the last working version. Make sure to fix it before restarting, as raids won't give any rewards otherwise.</p>
+<p>Run <code>/reload</code>, then beat a raid with that star level. If there's a mistake in your file, your log shows <code>Couldn't read</code> with the name of the file,
+and raids continue to use the last working version. Make sure to fix it before restarting, as raids that use that file won't give any rewards
+otherwise.</p>
 <p>If you're receiving an IV candy instead of your item, there's a typo in its id.</p>
 
                 
