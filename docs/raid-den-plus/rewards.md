@@ -49,7 +49,8 @@ You can also receive berries and Rare Candies, as well as a small chance for an 
 
 ## Rogue Mega Raids
 
-These reward the boss's **Mega Stone**, as well as the same rewards as a Tera Raid of that star level, other than Tera Shards.
+These reward the boss's **Mega Stone**, as well as the same rewards as a Tera Raid of that star level, other than Tera Shards. Mega Stones can be
+turned off with the [`raidsGiveMegaStones`](settings.md#gamerules) gamerule.
 
 The Pokémon you catch has the **Rogue Mark**. This gives it the title "the Former Rogue" and a glowing outline, which you can turn off in the
 [settings](settings.md).

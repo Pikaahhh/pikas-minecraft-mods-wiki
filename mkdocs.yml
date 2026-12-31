@@ -78,6 +78,7 @@ extra:
     credits.md: icons/book.png
     raid-den-plus/raid-rewards.md: icons/gold_ingot.png
     raid-den-plus/addons.md: icons/command_block.png
+    raid-den-plus/resource-packs.md: icons/item_frame.png
     raid-den-plus/requirements.md: icons/iron_pickaxe.png
     raid-den-plus/faq.md: icons/oak_sign.png
     raid-den-plus/troubleshooting.md: icons/spyglass.png
@@ -105,6 +106,7 @@ extra:
     raid-den-plus/datapacks.md: rdp-dens 62%
     raid-den-plus/raid-rewards.md: rdp-tera-catch-1 45%
     raid-den-plus/addons.md: rdp-mega-den 55%
+    raid-den-plus/resource-packs.md: rdp-mega-den 55%
     raid-den-plus/requirements.md: rdp-max-den 80%
     raid-den-plus/faq.md: rdp-tera-lobby 50%
     raid-den-plus/troubleshooting.md: rdp-dens 70%
@@ -230,6 +232,7 @@ nav:
           - Move Animations: raid-den-plus/move-animations.md
           - Controls: raid-den-plus/controls.md
           - Settings: raid-den-plus/settings.md
+          - Resource Packs: raid-den-plus/resource-packs.md
           - Requirements: raid-den-plus/requirements.md
       - FAQ & Troubleshooting:
           - Common Questions: raid-den-plus/faq.md

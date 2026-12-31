@@ -53,6 +53,8 @@ likely than the mod's own bosses, so make sure to include it. Existing dens keep
 If you change your file later, break any dens that have your boss before running `/reload`. Otherwise, they'll keep using the old version until you
 restart.
 
+You can also make the den always stay the same type of raid with [`KEEP_RAID_TYPE`](datapacks.md#placing-a-den).
+
 ## Choosing A Mega Evolution
 
 `custom_properties` is only required for Pokémon with multiple Mega Evolutions. These can be used for the `value`:
@@ -122,6 +124,14 @@ Only use whole numbers for `after` and `repeat`, otherwise the raid won't start.
 | 7 | 30 |
 
 For example, `"health_multi": 40` doubles the health of a 5 star boss. It has to be a whole number.
+
+## Its Shiny Odds
+
+`shiny_rate` changes how likely it is to be Shiny. This makes it a 1 in 512 chance:
+
+```json
+"shiny_rate": 512
+```
 
 ## Requiring Another Mod
 
@@ -214,3 +224,9 @@ its name:
 
 That one would go in `data/mypack/loot_table/raid/charizard.json`. Setting `replace` to `true` gives the
 rewards from your loot table instead of the normal ones, but players still receive the Mega Stone.
+
+`gives_mega_stone` decides if this boss gives its Mega Stone. It's used instead of the `raidsGiveMegaStones` [gamerule](settings.md#gamerules):
+
+```json
+"gives_mega_stone": false
+```

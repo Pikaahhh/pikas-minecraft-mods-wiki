@@ -10,6 +10,17 @@ This page covers how your Pokémon's moves work in [Rogue Mega Raids](mega-raids
 
 Your moves become stronger **Plus Moves** while you're Mega Evolved.
 
+Some moves change depending on the Pokémon using them:
+
+| Pokémon | Move | What it becomes |
+|---|---|---|
+| Mega Zygarde | Core Enforcer | Nihil Light |
+| Zacian (Crowned Sword) | Iron Head | Behemoth Blade |
+| Zamazenta (Crowned Shield) | Iron Head | Behemoth Bash |
+
+Damaging moves added by other mods can be used as well. Their cooldown and range are based on their power, and ones without an animation use a basic
+effect.
+
 ## Every Move You Can Use
 
 <!-- list: usable -->
@@ -694,11 +705,13 @@ Your moves become stronger **Plus Moves** while you're Mega Evolved.
     | Tar Shot | Status | - | 10s | 0.35s | 8 | Lowers the boss's Speed for 30s |
     | Wide Guard | Status | - | 20s | 0.7s | Self | Shields everyone behind your Pokémon from the next area attack, for up to 6 seconds |
 
-??? note "Steel (30)"
+??? note "Steel (32)"
     | Move | Kind | Power | Cooldown | Charge | Range | Effect |
     |---|---|---|---|---|---|---|
     | Anchor Shot | Physical | 80 | 8s | 1s | 6 | - |
     | Autotomize | Status | - | 10s | 1s | Self | Raises its Speed for 30s |
+    | Behemoth Bash | Physical | 100 | 10s | 1.5s | 6 | - |
+    | Behemoth Blade | Physical | 100 | 10s | 1.5s | 6 | - |
     | Bullet Punch | Physical | 30 | 3s | 0.35s | 6.5 | - |
     | Doom Desire | Special | 140 | 12s | 2.5s | Anywhere | - |
     | Double Iron Bash | Physical | 60 | 10s | 0.35s | 2 | - |
@@ -778,7 +791,7 @@ These show **Can't Be Used Here** during the raid:
 
 <!-- list: refused -->
 
-Acid, After You, Ally Switch, Aromatic Mist, Assist, Attract, Aurora Beam, Baton Pass, Behemoth Bash, Behemoth Blade, Bestow, Bubble, Burning Bulwark, Camouflage, Celebrate, Chilly Reception, Coaching, Corrosive Gas, Court Change, Crafty Shield, Defog, Destiny Bond, Doodle, Double Shock, Dragon Cheer, Dragon Rage, Egg Bomb, Electric Terrain, Electrify, Embargo, Entrainment, Eruption, Fairy Lock, Flame Burst, Flash, Flatter, Fling, Flower Shield, Foresight, Frustration, Gastro Acid, Gear Up, Grassy Terrain, Grudge, Guard Split, Guard Swap, Hail, Happy Hour, Heal Block, Heart Swap, Helping Hand, Hidden Power, Hold Hands, Horn Attack, Horn Drill, Hyper Fang, Imprison, Instruct, Ion Deluge, Kinesis, Lucky Chant, Lunar Blessing, Lunar Dance, Magic Coat, Magic Powder, Magic Room, Magnetic Flux, Malignant Chain, Me First, Mega Drain, Mighty Cleave, Mind Blown, Minimize, Miracle Eye, Misty Terrain, Mud Bomb, Mud Sport, Natural Gift, Nature Power, Night Shade, Nightmare, Odor Sleuth, Perish Song, Poison Gas, Pound, Powder, Powder Snow, Power Shift, Power Split, Power Swap, Power Trick, Present, Psych Up, Psychic Terrain, Pursuit, Pyro Ball, Quash, Rage Powder, Rain Dance, Recycle, Reflect Type, Return, Roar, Role Play, Rototiller, Sand Attack, Sandstorm, Scary Face, Scratch, Seismic Toss, Simple Beam, Sketch, Skill Swap, Sleep Talk, Sludge, Smokescreen, Snatch, Snowscape, Soak, Sonic Boom, Speed Swap, Spit Up, Spite, Stockpile, Stomp, Stuff Cheeks, Sucker Punch, Sunny Day, Swallow, Sweet Kiss, Sweet Scent, Switcheroo, Tachyon Cutter, Take Heart, Teatime, Teeter Dance, Thunderclap, Transform, Trick, Trump Card, Water Sport, Whirlwind, Withdraw, Wonder Room, Worry Seed
+Acid, After You, Ally Switch, Aromatic Mist, Assist, Attract, Aurora Beam, Baton Pass, Bestow, Bubble, Burning Bulwark, Camouflage, Celebrate, Chilly Reception, Coaching, Corrosive Gas, Court Change, Crafty Shield, Defog, Destiny Bond, Doodle, Double Shock, Dragon Cheer, Dragon Rage, Egg Bomb, Electric Terrain, Electrify, Embargo, Entrainment, Eruption, Fairy Lock, Flame Burst, Flash, Flatter, Fling, Flower Shield, Foresight, Frustration, Gastro Acid, Gear Up, Grassy Terrain, Grudge, Guard Split, Guard Swap, Hail, Happy Hour, Heal Block, Heart Swap, Helping Hand, Hidden Power, Hold Hands, Horn Attack, Horn Drill, Hyper Fang, Imprison, Instruct, Ion Deluge, Kinesis, Lucky Chant, Lunar Blessing, Lunar Dance, Magic Coat, Magic Powder, Magic Room, Magnetic Flux, Malignant Chain, Me First, Mega Drain, Mighty Cleave, Mind Blown, Minimize, Miracle Eye, Misty Terrain, Mud Bomb, Mud Sport, Natural Gift, Nature Power, Night Shade, Nightmare, Odor Sleuth, Perish Song, Poison Gas, Pound, Powder, Powder Snow, Power Shift, Power Split, Power Swap, Power Trick, Present, Psych Up, Psychic Terrain, Pursuit, Pyro Ball, Quash, Rage Powder, Rain Dance, Recycle, Reflect Type, Return, Roar, Role Play, Rototiller, Sand Attack, Sandstorm, Scary Face, Scratch, Seismic Toss, Simple Beam, Sketch, Skill Swap, Sleep Talk, Sludge, Smokescreen, Snatch, Snowscape, Soak, Sonic Boom, Speed Swap, Spit Up, Spite, Stockpile, Stomp, Stuff Cheeks, Sucker Punch, Sunny Day, Swallow, Sweet Kiss, Sweet Scent, Switcheroo, Tachyon Cutter, Take Heart, Teatime, Teeter Dance, Thunderclap, Transform, Trick, Trump Card, Water Sport, Whirlwind, Withdraw, Wonder Room, Worry Seed
 
 <!-- list end -->
 

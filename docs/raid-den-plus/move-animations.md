@@ -160,6 +160,8 @@ instead.
     | **Wugtrio** | Triple Dive |
     | **Wyrdeer** | Psyshield Bash |
     | **Xerneas** | Geomancy |
+    | **Zacian** | Behemoth Blade |
+    | **Zamazenta** | Behemoth Bash |
     | **Zarude** | Jungle Healing |
     | **Zoroark** | Night Daze |
 
@@ -201,7 +203,7 @@ Mega Evolving has a new animation in every battle as well. You can also use the 
 
 <!-- list: animated -->
 
-There are 684 moves with a new animation:
+There are 686 moves with a new animation:
 
 | Type | Moves |
 |---|---|
@@ -221,7 +223,7 @@ There are 684 moves with a new animation:
 | **Poison** (24) | Acid Armor, Baneful Bunker, Barb Barrage, Belch, Clear Smog, Coil, Corrosive Gas, Cross Poison, Dire Claw, Gastro Acid, Gunk Shot, Malignant Chain, Mortal Spin, Poison Jab, Poison Sting, Poison Tail, Purify, Shell Side Arm, Sludge Wave, Smog, Toxic Spikes, Toxic Thread, Venom Drench, Venoshock |
 | **Psychic** (60) | Agility, Ally Switch, Barrier, Calm Mind, Cosmic Power, Dream Eater, Eerie Spell, Esper Wing, Expanding Force, Extrasensory, Freezing Glare, Future Sight, Gravity, Guard Split, Guard Swap, Heal Block, Heal Pulse, Healing Wish, Heart Stamp, Hyperspace Hole, Imprison, Lumina Crash, Luster Purge, Magic Coat, Magic Powder, Magic Room, Meditate, Miracle Eye, Mirror Coat, Mist Ball, Mystical Power, Photon Geyser, Power Split, Power Swap, Power Trick, Prismatic Laser, Psyblade, Psychic Fangs, Psychic Noise, Psychic Terrain, Psycho Boost, Psycho Cut, Psycho Shift, Psyshield Bash, Psyshock, Psystrike, Psywave, Rest, Role Play, Skill Swap, Speed Swap, Stored Power, Synchronoise, Telekinesis, Teleport, Trick, Trick Room, Twin Beam, Wonder Room, Zen Headbutt |
 | **Rock** (19) | Accelerock, Ancient Power, Diamond Storm, Head Smash, Meteor Beam, Power Gem, Rock Blast, Rock Polish, Rock Tomb, Rock Wrecker, Rollout, Salt Cure, Sandstorm, Smack Down, Stealth Rock, Stone Axe, Stone Edge, Tar Shot, Wide Guard |
-| **Steel** (30) | Anchor Shot, Autotomize, Doom Desire, Double Iron Bash, Flash Cannon, Gear Grind, Gear Up, Gigaton Hammer, Gyro Ball, Hard Press, Heavy Slam, Iron Defense, Iron Head, Iron Tail, King's Shield, Magnet Bomb, Make It Rain, Metal Burst, Metal Claw, Metal Sound, Meteor Mash, Mirror Shot, Shelter, Shift Gear, Smart Strike, Spin Out, Steel Beam, Steel Roller, Steel Wing, Sunsteel Strike |
+| **Steel** (32) | Anchor Shot, Autotomize, Behemoth Bash, Behemoth Blade, Doom Desire, Double Iron Bash, Flash Cannon, Gear Grind, Gear Up, Gigaton Hammer, Gyro Ball, Hard Press, Heavy Slam, Iron Defense, Iron Head, Iron Tail, King's Shield, Magnet Bomb, Make It Rain, Metal Burst, Metal Claw, Metal Sound, Meteor Mash, Mirror Shot, Shelter, Shift Gear, Smart Strike, Spin Out, Steel Beam, Steel Roller, Steel Wing, Sunsteel Strike |
 | **Water** (35) | Aqua Cutter, Aqua Jet, Aqua Ring, Aqua Step, Aqua Tail, Brine, Chilling Water, Clamp, Crabhammer, Dive, Fishious Rend, Flip Turn, Hydro Cannon, Hydro Steam, Jet Punch, Life Dew, Liquidation, Muddy Water, Octazooka, Origin Pulse, Rain Dance, Razor Shell, Scald, Snipe Shot, Soak, Sparkling Aria, Steam Eruption, Surf, Surging Strikes, Triple Dive, Water Pledge, Water Spout, Waterfall, Wave Crash, Whirlpool |
 
 <!-- list end -->
@@ -253,6 +255,6 @@ Some other moves had their effects adjusted. Most of these are small, such as wh
 ??? note "Moves that don't have their own animation yet"
     <!-- list: none -->
 
-    Behemoth Bash, Behemoth Blade, Burning Bulwark, Double Shock, Heart Swap, Instruct, Lunar Blessing, Lunar Dance, Mighty Cleave, Mind Blown, Mirror Move, Nature Power, Struggle, Tachyon Cutter, Take Heart, Thunderclap
+    Burning Bulwark, Double Shock, Heart Swap, Instruct, Lunar Blessing, Lunar Dance, Mighty Cleave, Mind Blown, Mirror Move, Nature Power, Struggle, Tachyon Cutter, Take Heart, Thunderclap
 
     <!-- list end -->

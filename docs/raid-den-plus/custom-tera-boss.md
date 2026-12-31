@@ -66,6 +66,8 @@ likely than the mod's own bosses, so make sure to include it. Existing dens keep
 If you change your file later, break any dens that have your boss before running `/reload`. Otherwise, they'll keep using the old version until you
 restart.
 
+You can also make the den always stay the same type of raid with [`KEEP_RAID_TYPE`](datapacks.md#placing-a-den).
+
 !!! tip "If a different boss appears"
     Make sure you have `tera` at the end of the command. The location of a den decides which type of raid it's for if you leave that out, so your
     boss is replaced if it's in the wrong spot.

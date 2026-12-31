@@ -1,13 +1,18 @@
 # Raid Rewards
 
-The rewards for 1 to 6 star raids are all in one file:
+The rewards for 1 to 6 star raids are in these files:
 
-```
-data/raid_den_plus/sv_raid/rewards.json
-```
+| Raid | File |
+|---|---|
+| Tera and Max Raids | `data/raid_den_plus/sv_raid/rewards.json` |
+| Rogue Mega Raids | `data/raid_den_plus/sv_raid/mega_rewards.json` |
 
-Your file replaces the mod's, so start with a copy of it. You can find it by opening Raid Den Plus's `.jar` file with something like 7-Zip, in
+Your file replaces the mod's, so start with a copy of it. You can find both by opening Raid Den Plus's `.jar` file with something like 7-Zip, in
 the same folder as above.
+
+!!! note "Note"
+    Rogue Mega Raids used to share `rewards.json` before 0.5.0. If you have a datapack that changes it, you'll need to add `mega_rewards.json` to change
+    their rewards as well.
 
 To change the rewards of a single boss, give it [its own rewards](custom-tera-boss.md#its-own-rewards) instead.
 
@@ -16,10 +21,12 @@ The mod's 7 star bosses use Minecraft loot tables. To change those, replace `ter
 
 ## File Layout
 
-- `stars` has the rewards for Tera Raids and Rogue Mega Raids, from `"1"` to `"7"`. `"7"` is only used by custom bosses that don't have their own
-  rewards.
-- `max` has its own `stars` and `more_draws` in it, which are for Max Raids. It goes from `"1"` to `"6"`, with anything higher using `"6"`.
+- `stars` has the rewards for each star level, from `"1"` to `"7"`. In `rewards.json`, these are only for Tera Raids. `"7"` is only used by custom
+  bosses that don't have their own rewards.
+- `max` is only in `rewards.json`. It has its own `stars` and `more_draws` in it, which are for Max Raids. It goes from `"1"` to `"6"`, with anything higher using `"6"`.
 - `stats` is what the [special items](#items-that-depend-on-the-boss) use. This doesn't need to be changed.
+
+The boss's Mega Stone isn't in `mega_rewards.json`, as it's given in addition to these. It can be turned off with a [gamerule](settings.md#gamerules).
 
 Here's an example for 2 stars:
 
@@ -77,7 +84,8 @@ These change based on the Pokémon you beat:
 
 ## Testing It
 
-Run `/reload`, then beat a raid with that star level. If there's a mistake in your file, your log shows `Couldn't read sv_raid/rewards.json` and
-raids continue to use the last working version. Make sure to fix it before restarting, as raids won't give any rewards otherwise.
+Run `/reload`, then beat a raid with that star level. If there's a mistake in your file, your log shows `Couldn't read` with the name of the file,
+and raids continue to use the last working version. Make sure to fix it before restarting, as raids that use that file won't give any rewards
+otherwise.
 
 If you're receiving an IV candy instead of your item, there's a typo in its id.

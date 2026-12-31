@@ -46,7 +46,9 @@ my-raids/
     ├── mypack/
     │   └── raid/boss/garchomp.json
     └── raid_den_plus/
-        └── sv_raid/rewards.json
+        └── sv_raid/
+            ├── rewards.json
+            └── mega_rewards.json
 ```
 
 Use your own name, like `mypack`, for new bosses. Only use `raid_den_plus` to replace one of the mod's files.
@@ -58,6 +60,22 @@ To change a boss from the mod, copy its file into your datapack and edit it. It 
 
 You can find these files by opening Raid Den Plus's `.jar` file with something like 7-Zip. `t1` to `t7` are the star levels, and `mega` is for
 Rogue Mega Raids. If you want a different Pokémon, add it as a new boss instead of changing the `species` in one of these.
+
+## Placing A Den
+
+Operators can place a den with a chosen boss inside, which is useful for testing:
+
+```
+/crd dens ~ ~ ~ boss mypack:garchomp tera
+```
+
+`tera` or `max` decides which type of raid it's for. Leave this out for Rogue Mega Raids.
+
+Add `KEEP_RAID_TYPE` to the end if you'd like the den to always stay the same type of raid. It still gets a new boss and star level each time it resets:
+
+```
+/crd dens ~ ~ ~ boss mypack:garchomp tera KEEP_RAID_TYPE
+```
 
 ## Installing It
 

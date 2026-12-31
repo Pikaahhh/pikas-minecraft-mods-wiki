@@ -31,3 +31,4 @@ These are all optional, but Raid Den Plus has extra support for them:
 | [Cobblemon Battle Extras](https://modrinth.com/mod/cobblemon-battle-extras) | Its battle info fits in with the raid screens |
 | [Navas ZA Megas](https://modrinth.com/mod/navas-zamega) | Adds 6 more [Rogue Mega Raid](mega-raids.md#the-bosses) bosses, along with their Mega Stones |
 | [Radical Cobblemon Trainers](https://modrinth.com/mod/rctmod) | Its level cap applies to [raids](settings.md#config-file) as well |
+| [Radical Cobblemon Trainer Textures Plus](https://modrinth.com/resourcepack/rct-trainer-textures-plus) | A resource pack. NPC Trainers in raids use its skins instead of Minecraft's default ones |

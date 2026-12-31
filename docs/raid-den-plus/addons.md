@@ -27,14 +27,15 @@ Your mod needs to require Raid Den Plus, otherwise its files will be ignored.
     [[dependencies.my_raid_addon]]
     modId = "raid_den_plus"
     type = "required"
-    versionRange = "[0.4.0,)"
+    versionRange = "[0.5.0,)"
     ordering = "NONE"
     side = "BOTH"
     ```
 
 Your files go in the same folders that Raid Den Plus uses. Open its `.jar` file with something like 7-Zip to see how each one is written.
 
-Your entries are added to the ones from the mod. If you use a name that already exists, the mod's version is used instead of yours.
+Your entries are added to the ones from the mod. If you use a name that already exists, the mod's version is used instead of yours. If one
+of your entries has a mistake in it, your log shows which one and the rest still work.
 
 Unlike a datapack, everyone needs to have your addon installed.
 
@@ -158,6 +159,8 @@ These all go inside your mod's `.jar` file.
 | How big a boss is | `data/raid_den_plus/za/sizes.json` |
 | How a boss's health and staggering work | `data/raid_den_plus/za/health.json` |
 | How each attack of a special move plays out | `data/raid_den_plus/za/bosses.json` |
+| What each ability does | `data/raid_den_plus/za/abilities.json` |
+| What each held item does | `data/raid_den_plus/za/items.json` |
 | Which moves have their own sounds | `data/raid_den_plus/za/move_sounds.json` |
 | A Mega's cry, such as `gengar_mega.ogg`. It also needs to be in your `sounds.json` as `cry.<name>` | `assets/raid_den_plus/sounds/megafight/cry/<name>.ogg` |
 
@@ -184,4 +187,4 @@ These are regular Cobblemon animation files in `assets/<your mod>/bedrock/pokemo
 Animations are named after the Pokémon and its form, such as `gengar_mega_physical`. An attack can be `physical`, `special`, `rush` or `beam`, and
 `recoil` is used for getting hit.
 
-The [signature move animations](move-animations.md#signature-moves) use a format made for the mod, so you can't add those with one of these files.
+The [signature move animations](move-animations.md#signature-moves) need more than an animation file, so you can't add those with one of these.

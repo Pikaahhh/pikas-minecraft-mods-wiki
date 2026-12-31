@@ -73,6 +73,8 @@ likely than the mod's own bosses, so make sure to include it. Existing dens keep
 If you change your file later, break any dens that have your boss before running `/reload`. Otherwise, they'll keep using the old version until you
 restart.
 
+You can also make the den always stay the same type of raid with [`KEEP_RAID_TYPE`](datapacks.md#placing-a-den).
+
 !!! tip "If a different boss appears"
     Make sure you have `max` at the end of the command. Without it, Max Raid Dens need solid ground underneath and the blocks around them to be empty.
 

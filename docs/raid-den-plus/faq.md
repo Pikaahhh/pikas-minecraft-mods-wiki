@@ -42,6 +42,14 @@ Use `/gamerule sevenStarRaids true`.
 This can be changed in Cobblemon Raid Dens' settings, found in `config/cobblemonraiddens/`. You can learn what else can be changed
 [here](settings.md#cobblemon-raid-dens-settings).
 
+### Can I have the regular Cobblemon Raid Dens as well?
+
+Yes, use `/gamerule originalRaidSplitPercentage 50` to make half of the dens in your world regular ones. This can be any number from 0 to 100.
+
+### Can Mega Evolutions from other mods be bosses?
+
+Yes, use `/gamerule useUnsetMegas true`. You can learn more about it [here](settings.md#stars-for-other-megas).
+
 ### Can I add my own bosses?
 
 Yes, using a [datapack](datapacks.md). Bosses made for Cobblemon Raid Dens work as well.

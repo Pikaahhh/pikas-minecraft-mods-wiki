@@ -14,6 +14,9 @@ Raid Dens only show up after you've been near them. Ones found by other players 
 
 Markers turn grey after you beat the boss, until a new one appears.
 
+Regular Cobblemon Raid Dens don't show up on your maps. These only appear if you've changed `originalRaidSplitPercentage` in the
+[settings](settings.md#gamerules).
+
 ## Den Information
 
 If you're using Xaero's World Map, hovering over a den shows the boss's silhouette, type and star level, as well as how long is left until a new
