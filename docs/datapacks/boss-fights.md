@@ -344,8 +344,9 @@ Poipole's.
 They use the same keys as above, other than `scale`, `spawn_species` and `variants`. `camera` is only used if their world doesn't have its own
 [battle spots](ultra-beast-worlds.md#progression-battles), or they can't be used.
 
-Each player gets their own Ultra Beast in the Ultra worlds, so `max_trainers` and the last 3 numbers in `scaling` only matter if its home is a normal
-dimension.
+Each player gets their own Ultra Beast in the Ultra worlds. The fights are 1v1, and other players can't see yours.
+
+If its home is a normal dimension, you can raise `max_trainers` to let more players join in. Everyone can see the fight if it's above 1.
 
 The mod's file is:
 
@@ -354,8 +355,7 @@ The mod's file is:
   "spawn_species": "nihilego",
   "properties": "level=70",
   "hp_per_trainer": 4,
-  "scaling": [4, 6, 8, 10],
-  "max_trainers": 4,
+  "max_trainers": 1,
   "scale": 1.0,
   "ai_skill": 5,
   "boosts": {"highest": 1},

@@ -111,6 +111,8 @@ the world you're in.
 | `/ultraworld setWormhole` | Sets where the wormhole home appears to your current position. |
 | <code>/ultraworld setSpawning &lt;true&#124;false&gt;</code> | Sets whether Pokémon and mobs naturally spawn. Off by default. |
 | <code>/ultraworld setWeather &lt;true&#124;false&gt;</code> | Sets whether it can rain or thunder. Off by default. |
+| <code>/ultraworld setBuilding &lt;true&#124;false&gt;</code> | Sets whether players can place and break blocks outside of Creative. Off by default. |
+| <code>/ultraworld setReset &lt;true&#124;false&gt;</code> | Sets whether the world goes back to its saved build each time your world or server starts. Off by default. |
 | `/ultraworld setTime <time>` | Sets a fixed time. This can be `day`, `noon`, `night`, `midnight` or a number from 0 to 23999. |
 | `/ultraworld setTime normal` | Lets time pass normally again. |
 | `/ultraworld addBoss <boss>` | Adds a boss at your current position and direction. |

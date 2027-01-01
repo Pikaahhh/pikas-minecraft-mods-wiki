@@ -44,7 +44,6 @@ All of this can be customised using a [datapack](datapacks/floating-poke-ball-lo
 |---|---|
 | Red, green, yellow and blue wormholes | A Level 60 Pokémon, with a chance for it to be Legendary |
 | White wormholes | A Level 60 Ultra Beast, or Level 70 on [Progression](modes.md) |
-| Purple wormholes | A trip to a structure in your world |
 | [Wormhole Machine](wormholes/item-analyser.md) with a gem | A Level 60 Pokémon of the gem's type |
 | [Wormhole Machine](wormholes/item-analyser.md) with a full jar | A Level 5 Cosmog |
 

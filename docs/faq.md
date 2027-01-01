@@ -18,7 +18,7 @@ Summon a Cosmog using the [Wormhole Machine](wormholes/item-analyser.md), then e
 
 ### How do I fly to my waystones?
 
-Press the comma key instead of V while flying on Solgaleo, Lunala or a fused form of Necrozma. You can learn more about it
+Press the comma key instead of V while flying on Solgaleo, Lunala or Necrozma. You can learn more about it
 [here](wormholes/ultra-space.md#waystones-and-lodestones).
 
 ### Can other players steal the Pokémon from my wormhole?

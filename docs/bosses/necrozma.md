@@ -25,7 +25,7 @@ It's guaranteed if you go through 12 white wormholes without finding it. This no
 On [Progression](../modes.md), you'll need to beat [these Ultra Beasts](../modes.md#the-ultra-beasts-youll-need-to-beat) first. White wormholes then take you straight to
 Necrozma until you beat it.
 
-Right-click Necrozma when you're ready to battle. The first 4 players to ready up join the fight.
+Right-click Necrozma when you're ready to battle.
 
 ## Phase 1
 
@@ -74,14 +74,14 @@ You can learn more about how boss fights work [here](index.md).
 
 ## After You Win
 
-Necrozma loses its power, and each player gets their own Level 70 Necrozma to catch using any Poké Ball. It knows Photon Geyser, Power Gem,
+Necrozma loses its power, and each player who fought gets their own Level 70 Necrozma to catch using any Poké Ball. It knows Photon Geyser, Power Gem,
 Iron Defense and Night Slash.
 
 !!! warning "Warning"
     Make sure you catch it before leaving Ultra Megalopolis, otherwise you'll lose your chance to. If other players are still there, you'll
     have 30 seconds to come back.
 
-Necrozma needs to be fused with Solgaleo or Lunala before it can open wormholes.
+Necrozma can open wormholes, even without being fused with Solgaleo or Lunala.
 
 On [Progression](../modes.md), Ultra Beasts are now available for capture and Legendary Pokémon can appear in Ultra Space.
 

@@ -72,7 +72,6 @@ These multiply how common each wormhole is during the Ultra Warp Ride. 1 is norm
 | Legendary Chance | 1 | Multiplies the chance of a Legendary Pokémon through red, green, yellow and blue wormholes. For example, 0.5 gives wormholes with 3 rings a 50% chance. |
 | Red, Green, Yellow and Blue Wormholes | 1 each | How common each Ultra Space Wilds colour is. |
 | White Wormholes (Ultra Beasts) | 1 | How common white wormholes are. |
-| Purple Wormholes (Structures) | 1 | How common purple wormholes are. |
 | Orange and Gold Wormholes (Old Colours) | 1 each | Only used if you've turned `gameWormholeColours` off in the [config file](#other-config-files). |
 | No Rings, 1 Ring, 2 Rings, 3 Rings | 1 each | How common wormholes with that many rings are. |
 
@@ -162,7 +161,7 @@ These files have a few more options that aren't in the settings screen.
 | Key | Default | What it does |
 |---|---|---|
 | `requireMount` | `true` | Requires you to be riding one of the allowed Pokémon to enter a wormhole. You'll always need one to open them. |
-| `allowedMounts` | `["cobblemon:solgaleo", "cobblemon:lunala", "cobblemon:necrozma"]` | Which Pokémon can open wormholes. Necrozma has to be fused. |
+| `allowedMounts` | `["cobblemon:solgaleo", "cobblemon:lunala", "cobblemon:necrozma"]` | Which Pokémon can open wormholes. |
 | `gameWormholeColours` | `true` | Uses the wormhole colours from Ultra Sun & Ultra Moon. `false` uses the older H&W colours instead. |
 
 ### `config/hyperspace_wormholes_boss.json`

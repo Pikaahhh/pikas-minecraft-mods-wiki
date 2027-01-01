@@ -51,7 +51,7 @@ You can learn more about how boss fights work [here](index.md).
 
 ## After You Win
 
-Hoopa returns to its normal form, and each player has 3 minutes to catch their own using any Poké Ball.
+Hoopa returns to its normal form, and each player who fought has 3 minutes to catch their own using any Poké Ball.
 
 A Prison Bottle is dropped for each player as well. You'll only get this the first time, so make sure you don't lose it. If you have
 AllTheMons x Mega Showdown, you're able to craft another.

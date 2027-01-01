@@ -49,7 +49,7 @@ Walls prevent players from leaving the area. You can place them as blocks using 
 
 ### 5. Change The Rules
 
-You can also set the time, as well as turn on weather and natural spawns. You can learn more about these [here](#spawns-weather-and-time).
+You can also set the time, let players build, and turn on weather and natural spawns. You can learn more about these [here](#world-settings).
 
 ### 6. Save Your Build
 
@@ -91,7 +91,7 @@ bugworld/
         └── hyperspace_wormholes/ultra_beasts/stakataka.json      Moves Stakataka in
 ```
 
-## Spawns, Weather And Time
+## World Settings
 
 Run these inside your world to change them:
 
@@ -99,9 +99,15 @@ Run these inside your world to change them:
 |---|---|---|
 | <code>/ultraworld setSpawning &lt;true&#124;false&gt;</code> | Sets whether Pokémon and mobs naturally spawn. The Ultra Beast and any bosses still appear when this is off. | Off |
 | <code>/ultraworld setWeather &lt;true&#124;false&gt;</code> | Sets whether it can rain or thunder. | Off |
+| <code>/ultraworld setBuilding &lt;true&#124;false&gt;</code> | Sets whether players can place and break blocks outside of Creative. | Off |
+| <code>/ultraworld setReset &lt;true&#124;false&gt;</code> | Sets whether the world goes back to its saved build each time your world or server starts. | Off |
 | `/ultraworld setTime <time>` | Sets a fixed time. This can be `day`, `noon`, `night`, `midnight` or a number from 0 to 23999. | Time passes normally |
 
 Use `/ultraworld setTime normal` to let time pass again.
+
+!!! warning "Warning"
+    While `setReset` is on, everything changed since your last `saveBuild` is lost on the next restart. This includes anything players have built,
+    blocks outside of the area you saved, and items in chests. It won't reset if there isn't a saved build.
 
 !!! note "Note"
     These also apply to worlds made before H&W 2.6.0. If you want natural spawns or weather in one of those, turn them on using the commands
@@ -168,14 +174,14 @@ You can add as many [bosses](boss-fights.md) to your world as you want, with or 
 
 ## World Rules
 
-- Blocks can't be broken or placed unless you're in Creative, and waystones can't be used.
+- Blocks can't be broken or placed unless you're in Creative or `building` is on. Waystones can't be used.
 - Every player gets their own Ultra Beast. Players on Progression won't get one if they're riding with someone on Standard.
 - The wormhole home stays open until every player has left, and doesn't require a Solgaleo or Lunala to enter.
 - Players who log out there are sent to the world spawn when they rejoin. If they used `/ultraworld visit`, they'll return to where they were
   instead.
 - `/wormhole create` can be used with the world's name.
 
-H&W's own worlds reset each time your world loads. Custom worlds don't.
+H&W's own worlds reset each time your world loads and custom worlds don't, unless you change `reset`.
 
 ![The wormhole home under a stone gate](../assets/img/ultra-world-wormhole.jpg)
 
@@ -202,6 +208,8 @@ It needs the same namespace and name as its dimension, so `data/bugworld/dimensi
   "wormhole": [0.5, 65, -11.5],
   "spawning": false,
   "weather": false,
+  "building": false,
+  "reset": false,
   "time": 6000,
   "bosses": [{"boss": "mypack:mewtwo", "position": [12.5, 65, 20.5], "facing": 180}],
   "walls": [
@@ -224,6 +232,8 @@ It needs the same namespace and name as its dimension, so `data/bugworld/dimensi
 | `wormhole_facing` | The way it faces. If you leave it out, it faces where you land. |
 | `spawning` | `true` lets Pokémon and mobs naturally spawn. If you leave it out, it's `false`. |
 | `weather` | `true` lets it rain and thunder. If you leave it out, it's `false`. |
+| `building` | `true` lets players place and break blocks outside of Creative. If you leave it out, it's `false`. |
+| `reset` | Whether the world is reset each time your world or server starts. If you leave it out, H&W's own worlds reset and custom ones don't. |
 | `time` | A fixed time from 0 to 23999. 6000 is noon and 18000 is midnight. If you leave it out, time passes normally. |
 | `bosses` | The bosses, each with `boss` (its id), `position` and `facing`. Only `facing` can be left out. If you leave out `bosses`, there are none. |
 | `walls` | The flat walls, each between two corners. If you leave it out, there are none. |
@@ -254,11 +264,16 @@ The mod's own worlds use the same files, so you can use them as a reference. The
 under `data/hyperspace_wormholes/hyperspace_wormholes/ultra_worlds/`. `ultra_wilds_crag.json` is one of the smaller ones.
 
 You can change one by putting a file with the same name in your datapack under the `hyperspace_wormholes` namespace. This
-only moves the spots and walls, not the blocks. They don't use `build`, `bosses`, `spawning`, `weather`, `time` or `ultra_beast_facing`.
+only changes the spots, walls, `building` and `reset`, not the blocks. They don't use `build`, `bosses`, `spawning`, `weather`, `time` or `ultra_beast_facing`.
 
 !!! warning "Warning"
     Your file replaces the whole thing, so copy the mod's file and edit that. If you leave out `walls`, players will be able to walk out of the
     world.
+
+To let players keep a base in one of the mod's worlds, set `building` to `true` and `reset` to `false`. If you remove the datapack or take `reset` out
+later on, that world is cleared on the next restart along with everything built there, so make a backup first.
+
+Parts of the world you've already been to won't get any changes from later H&W updates while `reset` is `false`.
 
 ## The Ultra Beast
 
@@ -314,4 +329,6 @@ doesn't have one.
 | Players can walk through a wall | Check that they aren't in Creative Mode. If both corners are at the same height, it's a floor and not a wall. |
 | Pokémon or mobs aren't spawning | Run `/ultraworld setSpawning true` in that world. |
 | The build isn't there for someone else | Run `saveBuild` again, and make sure they restarted their world after adding it. |
+| Save your build with /ultraworld saveBuild first... | `setReset` needs a saved build. Run `saveBuild`, then try again. |
+| `Not resetting ..., as there's no saved build to put back` in your log | Run `saveBuild` again. If you've already done that, the build's file is missing from the datapack. |
 | `Skipping Ultra Beast world file` in your log | There's a mistake in the file. It'll tell you what's wrong at the end of the line. |

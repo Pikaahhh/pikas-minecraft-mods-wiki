@@ -13,6 +13,8 @@ Your one stop destination for learning all there is to know about the mods I've 
 
 </div>
 
+<div id="event-box" class="event-box" hidden></div>
+
 <div class="hw-features" markdown>
 
 <div class="hw-feature" markdown>

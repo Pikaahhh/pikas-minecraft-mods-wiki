@@ -13,7 +13,7 @@ You can learn more about Quick Battles [here](hyperspace/quick-battles.md).
 
 ## Wormholes
 
-These only work while you're flying on a Solgaleo, Lunala or a fused form of Necrozma.
+These only work while you're flying on a Solgaleo, Lunala or Necrozma.
 
 | Key | What it does | Name in your controls |
 |---|---|---|

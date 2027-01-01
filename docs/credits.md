@@ -33,8 +33,8 @@ Pokémon belongs to Nintendo, Creatures and GAME FREAK.
 | What | Made by | Licence |
 |---|---|---|
 | Item and block pictures, and the font | [Minecraft](https://www.minecraft.net), by Mojang | [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) |
-| Poké Balls, Berries and other Pokémon items | [Cobblemon](https://cobblemon.com), by the Cobblemon team | [Cobblemon's licence](https://gitlab.com/cable-mc/cobblemon-assets/-/blob/master/LICENSE) |
-| Hoopa, Necrozma, Solgaleo, Lunala, Ogerpon, Gigantamax Pokémon, Mega Evolutions and the Max Raid map marker | [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown), by Yajat Kaul and its artists | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), from [Mega Showdown's licence](https://github.com/yajatkaul/CobblemonMegaShowdown/blob/main/LICENSE.md) |
+| Poké Balls, Berries and other Pokémon items, as well as the Pokémon, type icons and shiny symbol on event cards | [Cobblemon](https://cobblemon.com), by the Cobblemon team | [Cobblemon's licence](https://gitlab.com/cable-mc/cobblemon-assets/-/blob/master/LICENSE) |
+| Hoopa, Necrozma, Solgaleo, Lunala, Ogerpon, Gigantamax Pokémon, Mega Evolutions, the Max Raid map marker, as well as the Tera and Gigantamax symbols on event cards | [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown), by Yajat Kaul and its artists | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), from [Mega Showdown's licence](https://github.com/yajatkaul/CobblemonMegaShowdown/blob/main/LICENSE.md) |
 | Cheer icons and the Tera Raid map marker | [Cobblemon Raid Dens](https://github.com/necro50n3/cobblemon-raiddens), by necroso1 | [MIT](assets/licences/cobblemon-raid-dens.txt) |
 | Ogerpon's hard hat | [Minecraft Hats Mini-pack 5](https://sketchfab.com/3d-models/minecraft-hats-mini-pack-5-d519572882954172849dba4d73479312), by [VoxelBear](https://sketchfab.com/VoxelBear) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 

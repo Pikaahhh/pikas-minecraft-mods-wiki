@@ -25,9 +25,12 @@ join in.
 
 ## Starting A Fight
 
-Right-click the boss to ready up. Once every player there is ready, you'll be moved in front of the boss and the battle begins.
+Right-click the boss to ready up. Once every player there is ready, you'll be moved in front of the boss and the battle begins at the same time for
+everyone.
 
-You'll need at least one Pokémon that hasn't fainted, and can't be in another battle.
+You'll need at least one Pokémon that hasn't fainted, and can't be in another battle. Players without one don't hold up the fight.
+
+Up to 4 players can battle, so if there are more of you it'll be the first 4 to ready up. Nobody can join after the fight starts.
 
 ## Fighting Together
 
@@ -38,6 +41,7 @@ You'll need at least one Pokémon that hasn't fainted, and can't be in another b
 - **Attacks** from the boss happen once each turn, targeting the Pokémon they'd deal the most damage to. Moves like Earthquake hit
   every player.
 - **Stats** start with a +1 to the boss's highest stat.
+- **Allies** and their HP are shown during the fight, so you can see how everyone's doing.
 
 Bosses also have different phases based on their HP.
 
@@ -52,14 +56,14 @@ One-hit KO moves from other mods are banned as well.
 
 ## Catching It
 
-The boss is beaten once it reaches 1 HP. Every player then gets their own copy to catch, which can't break out of any Poké Ball.
+The boss is beaten once it reaches 1 HP. Every player who fought then gets their own copy to catch, which can't break out of any Poké Ball. You'll
+still get one if all of your Pokémon fainted, as long as you stayed until the end. Players who only watched don't.
 
 This can be turned off with *Catch Beaten Bosses* in the [settings](../settings.md#legendaries).
 
 ## Hard Mode
 
-Hard mode is used when the player starting the fight has already beaten that boss. For Hoopa Unbound, this is the player who used the
-Distortion Splicer. The boss is Level 100, holds an item that strengthens its Psychic moves, and starts with a +1 to **all** of its stats.
+Hard mode is used when the first player to ready up has already beaten that boss. The boss is Level 100, holds an item that strengthens its Psychic moves, and starts with a +1 to **all** of its stats.
 
 To have it on for every Hoopa Unbound and Necrozma fight, use the `enableHardBossMode` [gamerule](../commands.md#gamerules).
 

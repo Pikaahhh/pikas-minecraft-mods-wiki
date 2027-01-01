@@ -16,6 +16,8 @@ The Ultra Warp Ride can only be started while riding one of these Pokémon:
 <figure><img src="../../assets/mons/necrozma_dawn.png" alt="Dawn Wings Necrozma" loading="lazy"><figcaption>Dawn Wings Necrozma</figcaption></figure>
 </div>
 
+Necrozma's normal form and Ultra Necrozma can be used as well.
+
 You can evolve your own from a Cosmog, which is summoned with the [Wormhole Machine](item-analyser.md).
 
 ## Opening A Wormhole
@@ -23,10 +25,11 @@ You can evolve your own from a Cosmog, which is summoned with the [Wormhole Mach
 ![An open wormhole](../assets/img/wormhole-open.jpg){ loading=lazy }
 
 1. Ride your Pokémon and fly into the air. This won't work if you're touching the ground or water.
-2. Press V. Your Pokémon roars and opens a wormhole in front of you.
+2. Press V. Your Pokémon roars and opens a wormhole where you're looking.
 3. Fly into the wormhole. It only stays open for 10 seconds.
 
-Players riding with you come along too. Solgaleo has room for 4 players in total.
+Players riding with you come along too. All of these Pokémon have room for 4 players in total. You'll sit on the back of Solgaleo and Dusk Mane
+Necrozma, while the others have you hanging on to them and each other.
 
 Pressing the comma key instead lets you travel to your activated waystones. You can learn more about that
 [here](ultra-space.md#waystones-and-lodestones).
@@ -61,7 +64,6 @@ The colour of a wormhole changes where it takes you. You can learn more about ea
 | <span class="dot" style="--c:#4cc84a"></span>Green | Crag World | From the start |
 | <span class="dot" style="--c:#f2cf3a"></span>Yellow | Cave World | From the start |
 | <span class="dot" style="--c:#4aa3f0"></span>Blue | Water World | From the start |
-| <span class="dot" style="--c:#a85ce0"></span>Purple | Above a structure in your world | After 2,000 light-years |
 | <span class="dot" style="--c:#ffffff"></span>White | An Ultra Beast's world | After 4,500 light-years |
 
 White wormholes become more common the further you travel:
@@ -73,8 +75,9 @@ White wormholes become more common the further you travel:
 | 20,000 | 37.5% |
 | 30,000 | 50% |
 
-Purple wormholes make up around 1 in 10 of the others once they start appearing. The rest are split evenly between red, green, yellow
-and blue.
+The rest are split evenly between red, green, yellow and blue.
+
+Purple wormholes were turned off in H&W 2.6.1. You can turn them back on with a [datapack](../datapacks/custom-wormholes.md#purple-wormholes) that comes with the mod.
 
 If you're on [Progression](../modes.md), white wormholes are more likely to take you to Ultra Beasts you haven't beaten yet.
 
@@ -94,9 +97,6 @@ after 1,000 light-years.
 | 3,500 | 31% | 50% | 16% | 3% |
 | 4,000 | 30% | 50% | 16% | 4% |
 | 4,500 and up | 29% | 50% | 16% | 5% |
-
-Purple wormholes have their own odds. Half of them have no rings, a quarter have 1, and the rest have 2 or 3. They're guaranteed 1 ring
-after 7,500 light-years, with another for every 7,500 after that.
 
 You can change how common each colour and ring count is in the [settings](../settings.md#wormhole-rarity). Datapacks can also change the
 colours or [add their own wormholes](../datapacks/custom-wormholes.md), while a [resource pack](../resource-packs.md) can change how the ride

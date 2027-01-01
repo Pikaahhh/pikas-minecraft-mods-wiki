@@ -22,7 +22,7 @@ Higher star distortions allow for better encounters, and there are tasks to comp
 
 ![An open wormhole](assets/img/wormhole-open.jpg){ loading=lazy }
 
-[Wormholes](wormholes/ultra-warp-ride.md) can be opened by Solgaleo, Lunala, or a fused form of Necrozma. Travel through
+[Wormholes](wormholes/ultra-warp-ride.md) can be opened by Solgaleo, Lunala or Necrozma. Travel through
 Ultra Space and visit the homes of different Ultra Beasts and other Pokémon, or summon Pokémon to you with the
 [Wormhole Machine](wormholes/item-analyser.md).
 

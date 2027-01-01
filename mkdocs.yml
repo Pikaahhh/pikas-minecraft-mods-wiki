@@ -143,9 +143,11 @@ extra:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/event-card.css
 
 extra_javascript:
   - javascripts/recipes.js
+  - javascripts/event-card.js
   - javascripts/ogerpon.js
   - javascripts/builder.js
   - javascripts/ogerpon-spots.js

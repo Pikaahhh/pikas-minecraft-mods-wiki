@@ -20,7 +20,7 @@ You can find what each message means [here](hyperspace/distortions.md#if-it-wont
 
 Make sure that:
 
-- You're riding a Solgaleo, Lunala, Dusk Mane Necrozma or Dawn Wings Necrozma.
+- You're riding a Solgaleo, Lunala or Necrozma.
 - You're flying, and not touching the ground or water.
 - 2 minutes and 30 seconds have passed since your last ride started.
 - You're not inside Hyperspace.

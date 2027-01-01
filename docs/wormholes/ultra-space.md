@@ -127,28 +127,11 @@ These odds can be changed in the [settings](../settings.md#ultra-beast-worlds). 
 If you're on [Progression](../modes.md), each Ultra Beast is a [miniboss](../modes.md#ultra-beast-minibosses). Ones you've already
 beaten are less common until you beat Necrozma.
 
-## Purple Wormholes
-
-Purple wormholes take you to the sky above a structure in your own world. There's no Pokémon waiting here, but more rings lead to rarer
-structures:
-
-| Rings | Where you'll go |
-|---|---|
-| None | Villages and Cobblemon's structures |
-| 1 | Minecraft's structures, and taverns from Dungeons and Taverns |
-| 2 | Larger Dungeons and Taverns structures, and Legendary Monuments without a Legendary Pokémon |
-| 3 | Legendary Monuments shrines, and the End Castle from Dungeons and Taverns |
-
-Dungeons and Taverns and Legendary Monuments structures require those mods to be installed. If there's nothing nearby for that many
-rings, you'll be taken to a structure from a lower one.
-
-You'll need to be riding your Solgaleo, Lunala or fused Necrozma to use the wormhole home from here.
-
 ## Waystones And Lodestones
 
 You can travel to your activated waystones and named lodestones in style via the Ultra Warp Ride.
 
-1. Fly into the air on Solgaleo, Lunala or a fused form of Necrozma.
+1. Fly into the air on Solgaleo, Lunala or Necrozma.
 2. Press the comma key, then fly into the wormhole.
 3. Each destination has its own wormhole. Fly into the one you want to visit. Closer ones appear first, so you'll need to fly longer for ones that
    are far away.

@@ -44,7 +44,7 @@ These are all optional, but H&W has extra support for them:
 | [Waystones](https://modrinth.com/mod/waystones) | Travel to your activated waystones via the Ultra Warp Ride |
 | [Cobblemon PokeNav](https://modrinth.com/mod/cobblemon-pokenav) | Shows available Pokémon while you're inside Hyperspace |
 | [CobbleDollars](https://modrinth.com/mod/cobbledollars) | Floating Poké Balls grant money when popped |
-| [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Purple wormholes can take you to its structures |
-| [Legendary Monuments](https://modrinth.com/mod/legendary-monuments) | Purple wormholes can take you to its shrines |
+| [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | [Purple wormholes](datapacks/custom-wormholes.md#purple-wormholes) can take you to its structures if you have the datapack |
+| [Legendary Monuments](https://modrinth.com/mod/legendary-monuments) | [Purple wormholes](datapacks/custom-wormholes.md#purple-wormholes) can take you to its shrines if you have the datapack |
 | [Reactive Music](https://modrinth.com/mod/reactive-music) | Turned down while H&W's music is playing |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | Opens the H&W [settings](settings.md) on Fabric. NeoForge doesn't need it. |
