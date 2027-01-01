@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../../stylesheets/event-card.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -1276,6 +1278,28 @@
     <span class="md-ellipsis">
       
         Pokémon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leading-to-structures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Leading To Structures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#purple-wormholes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purple Wormholes
       
     </span>
   </a>
@@ -2776,6 +2800,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#leading-to-structures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Leading To Structures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#purple-wormholes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purple Wormholes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#testing-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2827,7 +2873,7 @@ where they lead.</p>
 <span class="w">  </span><span class="nt">"colour"</span><span class="p">:</span><span class="w"> </span><span class="s2">"#FF69B4"</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>The name can be <code>red</code>, <code>green</code>, <code>yellow</code>, <code>blue</code>, <code>purple</code> or <code>white</code>, as well as <code>orange</code> and <code>gold</code> for the older colours. This only changes how
+<p>The name can be <code>red</code>, <code>green</code>, <code>yellow</code>, <code>blue</code> or <code>white</code>, as well as <code>orange</code> and <code>gold</code> for the older colours. This only changes how
 it looks. It still leads to the same place.</p>
 <p><code>colour</code> can be a hex colour like <code>#FF69B4</code>, or one of Minecraft's colour names like <code>dark_purple</code>. <code>color</code> works as well.</p>
 <h2 id="adding-a-wormhole">Adding A Wormhole<a class="headerlink" href="#adding-a-wormhole" title="Permanent link">&para;</a></h2>
@@ -2860,8 +2906,13 @@ it looks. It still leads to the same place.</p>
 </tr>
 <tr>
 <td><code>dimension</code></td>
-<td>The dimension it leads to. Required.</td>
+<td>The dimension it leads to. Required, unless you use <code>structures</code>.</td>
 <td>-</td>
+</tr>
+<tr>
+<td><code>structures</code></td>
+<td>Leads to a structure instead of a dimension. Either a list of <a href="#leading-to-structures">the ones you want</a>, or <code>true</code> for <a href="#purple-wormholes">random ones</a>.</td>
+<td><code>false</code></td>
 </tr>
 <tr>
 <td><code>chance</code></td>
@@ -2909,7 +2960,7 @@ including ones from other datapacks, the mod's own wormholes stop appearing. Any
 <p>A wormhole home opens near where they arrive, and doesn't require a Solgaleo or Lunala to enter. If someone logs out there, another one opens
 next to them when they rejoin.</p>
 <p>The Overworld, Nether and End are different, as players can get back from those by themselves. They'll need to be riding their Solgaleo, Lunala or
-fused Necrozma to use the wormhole home, and another one doesn't open when they rejoin.</p>
+Necrozma to use the wormhole home, and another one doesn't open when they rejoin.</p>
 <p>New dimensions require a restart instead of <code>/reload</code>.</p>
 <h2 id="pokemon">Pokémon<a class="headerlink" href="#pokemon" title="Permanent link">&para;</a></h2>
 <p><code>pokemon</code> is a list written the same way as <a href="../wormhole-pools/#options-for-each-pokemon">wormhole pools</a>, with the same options. They're Level 60
@@ -2923,6 +2974,81 @@ unless you set a <code>level</code>.</p>
 </ul>
 </li>
 </ul>
+<h2 id="leading-to-structures">Leading To Structures<a class="headerlink" href="#leading-to-structures" title="Permanent link">&para;</a></h2>
+<p>Use <code>structures</code> instead of <code>dimension</code> to take players to the sky above a structure. This one leads to either an Ancient City or a village:</p>
+<p><code>data/mypack/hyperspace_wormholes/wormholes/ruins.json</code></p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"colour"</span><span class="p">:</span><span class="w"> </span><span class="s2">"#1E6E78"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"structures"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"minecraft:ancient_city"</span><span class="p">,</span><span class="w"> </span><span class="s2">"#minecraft:village"</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.1</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"from_light_years"</span><span class="p">:</span><span class="w"> </span><span class="mi">2000</span>
+<span class="p">}</span>
+</code></pre></div>
+<ul>
+<li>You can use any structure, including ones from other mods and datapacks. Start it with <code>#</code> to use a structure tag, like <code>#minecraft:village</code>.</li>
+<li>One is picked at random each time. If there isn't one nearby, the others are tried.</li>
+<li>Players are taken to whichever dimension the structure is in, so <code>minecraft:bastion_remnant</code> leads to the Nether.</li>
+<li>Structures that don't exist are skipped, like when their mod isn't installed. Your log tells you which ones.</li>
+<li>If none of them can be found, it leads to the ground in the Overworld instead.</li>
+</ul>
+<p>There's no Pokémon waiting there. You'll need to be riding your Solgaleo, Lunala or Necrozma to use the wormhole home.</p>
+<h2 id="purple-wormholes">Purple Wormholes<a class="headerlink" href="#purple-wormholes" title="Permanent link">&para;</a></h2>
+<p>Purple wormholes take you to the sky above a random structure. H&amp;W 2.6.1 turned them off, but they're still included in the mod as a datapack.</p>
+<p><strong>When you make a world:</strong> Go to <code>More</code> &gt; <code>Data Packs</code>, then move Purple Wormholes to the right.</p>
+<p><strong>In a world you already have, or on a server:</strong> Run this command:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Fabric</label><label for="__tabbed_1_2">NeoForge</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code>/datapack enable "hyperspace_wormholes:purple_wormholes"
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code>/datapack enable "mod/hyperspace_wormholes:resourcepacks/purple_wormholes"
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>You can make your own by setting <code>structures</code> to <code>true</code>:</p>
+<p><code>data/mypack/hyperspace_wormholes/wormholes/purple.json</code></p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"colour"</span><span class="p">:</span><span class="w"> </span><span class="s2">"#B857FF"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"structures"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.1</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"from_light_years"</span><span class="p">:</span><span class="w"> </span><span class="mi">2000</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>There's no Pokémon waiting there either, but more rings lead to rarer structures:</p>
+<table>
+<thead>
+<tr>
+<th>Rings</th>
+<th>Where you'll go</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>Villages and Cobblemon's structures</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Minecraft's structures, and taverns from Dungeons and Taverns</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Larger Dungeons and Taverns structures, and Legendary Monuments without a Legendary Pokémon</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Legendary Monuments shrines, and the End Castle from Dungeons and Taverns</td>
+</tr>
+</tbody>
+</table>
+<p>Half of these wormholes have no rings, a quarter have 1, and the rest have 2 or 3. They're guaranteed 1 ring after 7,500 light-years, with another
+for every 7,500 after that.</p>
+<p>Dungeons and Taverns and Legendary Monuments structures require those mods to be installed. If there's nothing nearby for that many rings, you'll be
+taken to a structure from a lower one.</p>
+<p>You'll need to be riding your Solgaleo, Lunala or Necrozma to use the wormhole home from here.</p>
 <h2 id="testing-it">Testing It<a class="headerlink" href="#testing-it" title="Permanent link">&para;</a></h2>
 <p>Run <code>/wormhole create &lt;dimension&gt;</code>, using the dimension's name without its namespace. For example, <code>/wormhole create the_nether</code>.</p>
 <p>To see it during the Ultra Warp Ride, set its <code>chance</code> to <code>1</code> and leave out <code>from_light_years</code>, then change them back afterwards.</p>
@@ -2955,7 +3081,7 @@ wrong with one that didn't:</p>
 </tr>
 <tr>
 <td><code>Missing colour</code> or <code>Missing dimension</code></td>
-<td>Both of these are required for new wormholes.</td>
+<td>Both of these are required for new wormholes, unless you use <code>structures</code> instead of <code>dimension</code>.</td>
 </tr>
 </tbody>
 </table>
@@ -3006,6 +3132,8 @@ wrong with one that didn't:</p>
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/recipes.js"></script>
+      
+        <script src="../../javascripts/event-card.js"></script>
       
         <script src="../../javascripts/ogerpon.js"></script>
       

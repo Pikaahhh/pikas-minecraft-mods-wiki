@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../stylesheets/event-card.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -3171,6 +3173,14 @@ the world you're in.</p>
 <td>Sets whether it can rain or thunder. Off by default.</td>
 </tr>
 <tr>
+<td><code>/ultraworld setBuilding &lt;true&#124;false&gt;</code></td>
+<td>Sets whether players can place and break blocks outside of Creative. Off by default.</td>
+</tr>
+<tr>
+<td><code>/ultraworld setReset &lt;true&#124;false&gt;</code></td>
+<td>Sets whether the world goes back to its saved build each time your world or server starts. Off by default.</td>
+</tr>
+<tr>
 <td><code>/ultraworld setTime &lt;time&gt;</code></td>
 <td>Sets a fixed time. This can be <code>day</code>, <code>noon</code>, <code>night</code>, <code>midnight</code> or a number from 0 to 23999.</td>
 </tr>
@@ -3325,6 +3335,8 @@ the world you're in.</p>
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/recipes.js"></script>
+      
+        <script src="../javascripts/event-card.js"></script>
       
         <script src="../javascripts/ogerpon.js"></script>
       

@@ -1,0 +1,48 @@
+/* A short version of the raid lobby in game. --u is one of its pixels */
+.event-box { container-type: inline-size; box-sizing: border-box; width: 100%; margin: 1.2rem auto 0; max-width: 70rem; padding: 0 0.8rem; }
+.event-box[hidden] { display: none; }
+.event-card { --u: min(2px, 100cqw / 560); position: relative; height: calc(80 * var(--u)); font: calc(8 * var(--u)) / 1.125 var(--mc-font); color: var(--text); }
+.event-tera { --text: #f6e7c5; --shadow: #3d3931; --edge: #cbbea4; --level: #3a1809; --level-shadow: transparent; }
+.event-max { --text: #f6e7c5; --shadow: #3d3931; --edge: #cbbea4; --level: #f6e7c5; --level-shadow: #3d3931; }
+.event-mega { --text: #fceaf6; --shadow: #3f3a3d; --edge: #e0b0cf; --level: #fceaf6; --level-shadow: #3f3a3d; }
+
+.event-card * { position: absolute; margin: 0; white-space: nowrap; }
+.event-card img, .event-card canvas, .event-card .event-icon { max-width: none; image-rendering: pixelated; }
+.event-card .event-back { left: 0; top: 0; width: 100%; height: 100%; }
+.event-card .event-name { position: static; display: inline; }
+.event-card :is(.event-word, .event-star) { position: static; display: inline-block; }
+
+.event-title, .event-row, .event-line { left: calc(12 * var(--u)); }
+.event-title { top: calc(7 * var(--u)); width: calc(345 * var(--u)); font-size: calc(16 * var(--u)); letter-spacing: calc(var(--gap) * var(--u)); text-shadow: 0.125em 0 var(--text), 0.125em 0.125em var(--shadow), 0.25em 0.125em var(--shadow); }
+/* The empty space around the two symbols isn't the same, so these make them as tall as the letters and line them up */
+.event-card .event-title img { width: 1em; height: 1em; margin: 0 0.1875em 0 0.3125em; vertical-align: top; filter: drop-shadow(0.125em 0.125em 0 var(--shadow)); }
+.event-card .event-gmax img { width: 1.474em; height: 1.474em; margin: -0.151em 0.066em -0.323em 0.1875em; }
+.event-name.event-shiny { --text: #fb5454; color: #fb5454; }
+.event-name.event-gmax { --text: #ea497e; color: #ea497e; }
+.event-name .event-word { text-shadow: 0.125em 0 var(--text), 0.125em 0.125em var(--shadow), 0.25em 0.125em var(--shadow); }
+.event-line { top: calc(28 * var(--u)); width: calc(var(--line) * var(--u)); height: var(--u); background: var(--edge); }
+.event-row { top: calc(36 * var(--u)); text-shadow: 0.125em 0.125em 0 var(--shadow); }
+.event-ends { top: calc(54 * var(--u)); }
+.event-card .event-moving { right: calc(95 * var(--u)); top: 0; width: calc(130 * var(--u)); height: calc(80 * var(--u)); }
+.event-card .event-boss { right: calc(100 * var(--u)); top: calc(5 * var(--u)); width: calc(120 * var(--u)); height: calc(70 * var(--u)); object-fit: contain; object-position: bottom; }
+.event-card .event-icon { right: calc(48 * var(--u)); top: calc(6 * var(--u)); width: calc(32 * var(--u)); height: calc(32 * var(--u)); object-fit: contain; }
+.event-max .event-icon { background-size: 1800% 100%; }
+.event-level, .event-stars { right: calc(8 * var(--u)); width: calc(112 * var(--u)); text-align: center; }
+.event-level { top: calc(42 * var(--u)); color: var(--level); text-shadow: 0.125em 0.125em var(--level-shadow); }
+.event-stars { top: calc(53 * var(--u)); display: flex; justify-content: center; }
+.event-card .event-stars img { width: calc(16 * var(--u)); height: auto; }
+
+@media (max-width: 760px) {
+  .event-box { margin-bottom: 0.8rem; }
+  .event-card { --u: calc(100cqw / 200); height: calc(176 * var(--u)); }
+  .event-title { width: calc(182 * var(--u)); }
+  .event-card .event-name { display: block; }
+  .event-line { top: calc(44 * var(--u)); }
+  .event-row { top: calc(49 * var(--u)); width: calc(180 * var(--u)); white-space: normal; }
+  .event-ends { top: calc(72 * var(--u)); }
+  .event-card .event-moving { top: calc(96 * var(--u)); }
+  .event-card .event-boss { top: calc(101 * var(--u)); }
+  .event-card .event-icon { top: calc(102 * var(--u)); }
+  .event-card .event-level { top: calc(138 * var(--u)); }
+  .event-card .event-stars { top: calc(149 * var(--u)); }
+}

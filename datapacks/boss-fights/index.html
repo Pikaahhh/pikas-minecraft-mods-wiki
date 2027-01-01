@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../../stylesheets/event-card.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -3733,15 +3735,14 @@ Beast (like <code>ultra_beast_guzzlord.json</code>). That file is used instead o
 Poipole's.</p>
 <p>They use the same keys as above, other than <code>scale</code>, <code>spawn_species</code> and <code>variants</code>. <code>camera</code> is only used if their world doesn't have its own
 <a href="../ultra-beast-worlds/#progression-battles">battle spots</a>, or they can't be used.</p>
-<p>Each player gets their own Ultra Beast in the Ultra worlds, so <code>max_trainers</code> and the last 3 numbers in <code>scaling</code> only matter if its home is a normal
-dimension.</p>
+<p>Each player gets their own Ultra Beast in the Ultra worlds. The fights are 1v1, and other players can't see yours.</p>
+<p>If its home is a normal dimension, you can raise <code>max_trainers</code> to let more players join in. Everyone can see the fight if it's above 1.</p>
 <p>The mod's file is:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">"spawn_species"</span><span class="p">:</span><span class="w"> </span><span class="s2">"nihilego"</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"properties"</span><span class="p">:</span><span class="w"> </span><span class="s2">"level=70"</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"hp_per_trainer"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">"scaling"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">],</span>
-<span class="w">  </span><span class="nt">"max_trainers"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"max_trainers"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"scale"</span><span class="p">:</span><span class="w"> </span><span class="mf">1.0</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"ai_skill"</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"boosts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"highest"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">},</span>
@@ -3870,6 +3871,8 @@ datapacks, add the namespace and 2 underscores first, like <code>mypack__mewtwo.
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/recipes.js"></script>
+      
+        <script src="../../javascripts/event-card.js"></script>
       
         <script src="../../javascripts/ogerpon.js"></script>
       

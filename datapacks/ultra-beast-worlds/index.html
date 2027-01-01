@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../../stylesheets/event-card.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -1316,10 +1318,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#spawns-weather-and-time" class="md-nav__link">
+  <a href="#world-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Spawns, Weather And Time
+        World Settings
       
     </span>
   </a>
@@ -2997,10 +2999,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#spawns-weather-and-time" class="md-nav__link">
+  <a href="#world-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Spawns, Weather And Time
+        World Settings
       
     </span>
   </a>
@@ -3185,7 +3187,7 @@ whatever you want.</p>
 <p>Walls prevent players from leaving the area. You can place them as blocks using <a href="#ultra-barriers">Ultra Barriers</a>, or with
 <a href="#walls">commands</a>.</p>
 <h3 id="5-change-the-rules">5. Change The Rules<a class="headerlink" href="#5-change-the-rules" title="Permanent link">&para;</a></h3>
-<p>You can also set the time, as well as turn on weather and natural spawns. You can learn more about these <a href="#spawns-weather-and-time">here</a>.</p>
+<p>You can also set the time, let players build, and turn on weather and natural spawns. You can learn more about these <a href="#world-settings">here</a>.</p>
 <h3 id="6-save-your-build">6. Save Your Build<a class="headerlink" href="#6-save-your-build" title="Permanent link">&para;</a></h3>
 <p>Run <code>/ultraworld saveBuild &lt;from&gt; &lt;to&gt;</code>, using 2 opposite corners that surround your entire build. Look at a block and press Tab to fill
 in its coordinates.</p>
@@ -3215,7 +3217,7 @@ aren't, so they'll keep the ones from the first version.</p>
     └── hyperspace_wormholes/
         └── hyperspace_wormholes/ultra_beasts/stakataka.json      Moves Stakataka in
 </code></pre></div>
-<h2 id="spawns-weather-and-time">Spawns, Weather And Time<a class="headerlink" href="#spawns-weather-and-time" title="Permanent link">&para;</a></h2>
+<h2 id="world-settings">World Settings<a class="headerlink" href="#world-settings" title="Permanent link">&para;</a></h2>
 <p>Run these inside your world to change them:</p>
 <table>
 <thead>
@@ -3237,6 +3239,16 @@ aren't, so they'll keep the ones from the first version.</p>
 <td>Off</td>
 </tr>
 <tr>
+<td><code>/ultraworld setBuilding &lt;true&#124;false&gt;</code></td>
+<td>Sets whether players can place and break blocks outside of Creative.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td><code>/ultraworld setReset &lt;true&#124;false&gt;</code></td>
+<td>Sets whether the world goes back to its saved build each time your world or server starts.</td>
+<td>Off</td>
+</tr>
+<tr>
 <td><code>/ultraworld setTime &lt;time&gt;</code></td>
 <td>Sets a fixed time. This can be <code>day</code>, <code>noon</code>, <code>night</code>, <code>midnight</code> or a number from 0 to 23999.</td>
 <td>Time passes normally</td>
@@ -3244,6 +3256,11 @@ aren't, so they'll keep the ones from the first version.</p>
 </tbody>
 </table>
 <p>Use <code>/ultraworld setTime normal</code> to let time pass again.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>While <code>setReset</code> is on, everything changed since your last <code>saveBuild</code> is lost on the next restart. This includes anything players have built,
+blocks outside of the area you saved, and items in chests. It won't reset if there isn't a saved build.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>These also apply to worlds made before H&amp;W 2.6.0. If you want natural spawns or weather in one of those, turn them on using the commands
@@ -3320,14 +3337,14 @@ placing them, as they're part of your build.</p>
 </div>
 <h2 id="world-rules">World Rules<a class="headerlink" href="#world-rules" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Blocks can't be broken or placed unless you're in Creative, and waystones can't be used.</li>
+<li>Blocks can't be broken or placed unless you're in Creative or <code>building</code> is on. Waystones can't be used.</li>
 <li>Every player gets their own Ultra Beast. Players on Progression won't get one if they're riding with someone on Standard.</li>
 <li>The wormhole home stays open until every player has left, and doesn't require a Solgaleo or Lunala to enter.</li>
 <li>Players who log out there are sent to the world spawn when they rejoin. If they used <code>/ultraworld visit</code>, they'll return to where they were
   instead.</li>
 <li><code>/wormhole create</code> can be used with the world's name.</li>
 </ul>
-<p>H&amp;W's own worlds reset each time your world loads. Custom worlds don't.</p>
+<p>H&amp;W's own worlds reset each time your world loads and custom worlds don't, unless you change <code>reset</code>.</p>
 <p><img alt="The wormhole home under a stone gate" src="../../assets/img/ultra-world-wormhole.jpg" /></p>
 <p><em>The wormhole home.</em></p>
 <h2 id="the-file">The File<a class="headerlink" href="#the-file" title="Permanent link">&para;</a></h2>
@@ -3347,6 +3364,8 @@ placing them, as they're part of your build.</p>
 <span class="w">  </span><span class="nt">"wormhole"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mf">0.5</span><span class="p">,</span><span class="w"> </span><span class="mi">65</span><span class="p">,</span><span class="w"> </span><span class="mf">-11.5</span><span class="p">],</span>
 <span class="w">  </span><span class="nt">"spawning"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"weather"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"building"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"reset"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"time"</span><span class="p">:</span><span class="w"> </span><span class="mi">6000</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"bosses"</span><span class="p">:</span><span class="w"> </span><span class="p">[{</span><span class="nt">"boss"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mypack:mewtwo"</span><span class="p">,</span><span class="w"> </span><span class="nt">"position"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mf">12.5</span><span class="p">,</span><span class="w"> </span><span class="mi">65</span><span class="p">,</span><span class="w"> </span><span class="mf">20.5</span><span class="p">],</span><span class="w"> </span><span class="nt">"facing"</span><span class="p">:</span><span class="w"> </span><span class="mi">180</span><span class="p">}],</span>
 <span class="w">  </span><span class="nt">"walls"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
@@ -3399,6 +3418,14 @@ placing them, as they're part of your build.</p>
 <td><code>true</code> lets it rain and thunder. If you leave it out, it's <code>false</code>.</td>
 </tr>
 <tr>
+<td><code>building</code></td>
+<td><code>true</code> lets players place and break blocks outside of Creative. If you leave it out, it's <code>false</code>.</td>
+</tr>
+<tr>
+<td><code>reset</code></td>
+<td>Whether the world is reset each time your world or server starts. If you leave it out, H&amp;W's own worlds reset and custom ones don't.</td>
+</tr>
+<tr>
 <td><code>time</code></td>
 <td>A fixed time from 0 to 23999. 6000 is noon and 18000 is midnight. If you leave it out, time passes normally.</td>
 </tr>
@@ -3432,12 +3459,15 @@ that world to set up everything else, as long as the datapack is a folder and no
 <p>The mod's own worlds use the same files, so you can use them as a reference. They're in the mod's jar
 under <code>data/hyperspace_wormholes/hyperspace_wormholes/ultra_worlds/</code>. <code>ultra_wilds_crag.json</code> is one of the smaller ones.</p>
 <p>You can change one by putting a file with the same name in your datapack under the <code>hyperspace_wormholes</code> namespace. This
-only moves the spots and walls, not the blocks. They don't use <code>build</code>, <code>bosses</code>, <code>spawning</code>, <code>weather</code>, <code>time</code> or <code>ultra_beast_facing</code>.</p>
+only changes the spots, walls, <code>building</code> and <code>reset</code>, not the blocks. They don't use <code>build</code>, <code>bosses</code>, <code>spawning</code>, <code>weather</code>, <code>time</code> or <code>ultra_beast_facing</code>.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Your file replaces the whole thing, so copy the mod's file and edit that. If you leave out <code>walls</code>, players will be able to walk out of the
 world.</p>
 </div>
+<p>To let players keep a base in one of the mod's worlds, set <code>building</code> to <code>true</code> and <code>reset</code> to <code>false</code>. If you remove the datapack or take <code>reset</code> out
+later on, that world is cleared on the next restart along with everything built there, so make a backup first.</p>
+<p>Parts of the world you've already been to won't get any changes from later H&amp;W updates while <code>reset</code> is <code>false</code>.</p>
 <h2 id="the-ultra-beast">The Ultra Beast<a class="headerlink" href="#the-ultra-beast" title="Permanent link">&para;</a></h2>
 <p>The Ultra Beast's file decides which world it lives in. <code>/ultraworld create</code> creates this for you, or you can set its
 <a href="../ultra-beasts/#every-key"><code>home</code></a> yourself:</p>
@@ -3537,6 +3567,14 @@ doesn't have one.</p>
 <td>Run <code>saveBuild</code> again, and make sure they restarted their world after adding it.</td>
 </tr>
 <tr>
+<td>Save your build with /ultraworld saveBuild first...</td>
+<td><code>setReset</code> needs a saved build. Run <code>saveBuild</code>, then try again.</td>
+</tr>
+<tr>
+<td><code>Not resetting ..., as there's no saved build to put back</code> in your log</td>
+<td>Run <code>saveBuild</code> again. If you've already done that, the build's file is missing from the datapack.</td>
+</tr>
+<tr>
 <td><code>Skipping Ultra Beast world file</code> in your log</td>
 <td>There's a mistake in the file. It'll tell you what's wrong at the end of the line.</td>
 </tr>
@@ -3589,6 +3627,8 @@ doesn't have one.</p>
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/recipes.js"></script>
+      
+        <script src="../../javascripts/event-card.js"></script>
       
         <script src="../../javascripts/ogerpon.js"></script>
       

@@ -55,6 +55,8 @@
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../stylesheets/event-card.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -2850,8 +2852,10 @@ join in.</p>
 </div>
 </div>
 <h2 id="starting-a-fight">Starting A Fight<a class="headerlink" href="#starting-a-fight" title="Permanent link">&para;</a></h2>
-<p>Right-click the boss to ready up. Once every player there is ready, you'll be moved in front of the boss and the battle begins.</p>
-<p>You'll need at least one Pokémon that hasn't fainted, and can't be in another battle.</p>
+<p>Right-click the boss to ready up. Once every player there is ready, you'll be moved in front of the boss and the battle begins at the same time for
+everyone.</p>
+<p>You'll need at least one Pokémon that hasn't fainted, and can't be in another battle. Players without one don't hold up the fight.</p>
+<p>Up to 4 players can battle, so if there are more of you it'll be the first 4 to ready up. Nobody can join after the fight starts.</p>
 <h2 id="fighting-together">Fighting Together<a class="headerlink" href="#fighting-together" title="Permanent link">&para;</a></h2>
 <p><img alt="Hoopa Unbound in the middle of a battle" loading="lazy" src="../assets/img/hoopa-fight.jpg" /></p>
 <ul>
@@ -2860,6 +2864,7 @@ join in.</p>
 <li><strong>Attacks</strong> from the boss happen once each turn, targeting the Pokémon they'd deal the most damage to. Moves like Earthquake hit
   every player.</li>
 <li><strong>Stats</strong> start with a +1 to the boss's highest stat.</li>
+<li><strong>Allies</strong> and their HP are shown during the fight, so you can see how everyone's doing.</li>
 </ul>
 <p>Bosses also have different phases based on their HP.</p>
 <h2 id="banned-moves">Banned Moves<a class="headerlink" href="#banned-moves" title="Permanent link">&para;</a></h2>
@@ -2868,11 +2873,11 @@ join in.</p>
 Guardian of Alola, Destiny Bond and Perish Song.</p>
 <p>One-hit KO moves from other mods are banned as well.</p>
 <h2 id="catching-it">Catching It<a class="headerlink" href="#catching-it" title="Permanent link">&para;</a></h2>
-<p>The boss is beaten once it reaches 1 HP. Every player then gets their own copy to catch, which can't break out of any Poké Ball.</p>
+<p>The boss is beaten once it reaches 1 HP. Every player who fought then gets their own copy to catch, which can't break out of any Poké Ball. You'll
+still get one if all of your Pokémon fainted, as long as you stayed until the end. Players who only watched don't.</p>
 <p>This can be turned off with <em>Catch Beaten Bosses</em> in the <a href="../settings/#legendaries">settings</a>.</p>
 <h2 id="hard-mode">Hard Mode<a class="headerlink" href="#hard-mode" title="Permanent link">&para;</a></h2>
-<p>Hard mode is used when the player starting the fight has already beaten that boss. For Hoopa Unbound, this is the player who used the
-Distortion Splicer. The boss is Level 100, holds an item that strengthens its Psychic moves, and starts with a +1 to <strong>all</strong> of its stats.</p>
+<p>Hard mode is used when the first player to ready up has already beaten that boss. The boss is Level 100, holds an item that strengthens its Psychic moves, and starts with a +1 to <strong>all</strong> of its stats.</p>
 <p>To have it on for every Hoopa Unbound and Necrozma fight, use the <code>enableHardBossMode</code> <a href="../commands/#gamerules">gamerule</a>.</p>
 <h2 id="bad-luck-protection">Bad Luck Protection<a class="headerlink" href="#bad-luck-protection" title="Permanent link">&para;</a></h2>
 <p>If you go 12 tries without finding a boss, your next one is guaranteed. This no longer applies after beating it for the first time.</p>
@@ -2932,6 +2937,8 @@ Distortion Splicer. The boss is Level 100, holds an item that strengthens its Ps
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/recipes.js"></script>
+      
+        <script src="../javascripts/event-card.js"></script>
       
         <script src="../javascripts/ogerpon.js"></script>
       
